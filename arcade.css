@@ -434,6 +434,16 @@ main,.foot{overflow-x:hidden;overflow-x:clip}
 .fc:hover{background:var(--lemon);color:var(--ink);border-color:var(--lemon);transform:translateY(-2px)}
 .menu__contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;flex:none}
 .menu .menu__contact a{font-size:1rem;font-stretch:100%;-webkit-text-stroke:0;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:999px;padding:8px 14px;text-transform:none;font-weight:800;box-shadow:3px 3px 0 var(--ink)}
+.foot__soc{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}
+.foot__soc-l{font-family:var(--px);font-size:1.35rem;color:var(--lemon);letter-spacing:.04em;margin-right:4px}
+.fs{display:inline-flex;align-items:center;gap:10px;padding:9px 16px 9px 10px;background:#fff;color:var(--ink);border:3px solid #fff;text-decoration:none;font-weight:900;font-size:1rem;box-shadow:4px 4px 0 var(--coral);transition:transform .15s,box-shadow .15s,background .15s}
+.fs svg{width:30px;height:30px;padding:5px;background:var(--ink);color:#fff;flex:none}
+.fs--ig svg{background:linear-gradient(45deg,#FFB33A,#FF4FA3 55%,#7B4DFF)}
+.fs--fb svg{background:#1877F2}
+.fs--tt svg{background:var(--ink);color:#fff;filter:drop-shadow(-1px -1px 0 #25F4EE) drop-shadow(1px 1px 0 #FE2C55)}
+.fs:hover{transform:translate(-2px,-2px) rotate(-2deg);box-shadow:7px 7px 0 var(--lemon)}
+.fs:focus-visible{outline:3px solid var(--lemon);outline-offset:3px}
+@media (max-width:520px){.foot__soc-l{flex-basis:100%}}
 .foot__danger{margin-top:26px;display:flex}
 .dont{background:transparent;border:3px solid var(--red);color:var(--red);font-weight:800;font-size:1rem;padding:12px 22px;cursor:pointer;letter-spacing:.01em;transition:background .15s,color .15s,transform .15s}
 .dont:hover{background:var(--red);color:#fff;animation:dontWig .35s ease-in-out infinite}
