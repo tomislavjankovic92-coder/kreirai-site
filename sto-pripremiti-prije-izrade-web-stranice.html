@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<script>
+  // SEO: jedna adresa po stranici. GitHub Pages ne zna raditi 301
+  // preusmjeravanja, pa svaku "drugu" adresu iste stranice odmah
+  // prebacujemo na službenu (ista kao <link rel="canonical">):
+  // www.kreirai.hr → kreirai.hr, /index.html → /, /portfolio → /portfolio.html
+  (function () {
+    var h = location.hostname;
+    if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
+    var p = location.pathname, n = p;
+    if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice)\/?$/);
+    if (m) n = '/' + m[1] + '.html';
+    if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
+  })();
+</script>
+<script>
+  // Spriječi preglednik da pri osvježavanju (refresh) stranice vrati
+  // korisnika na mjesto gdje je zadnje skrolao — stranica uvijek kreće
+  // od vrha. Mora se postaviti što prije, prije nego preglednik stigne
+  // primijeniti svoje zadano ponašanje vraćanja scroll pozicije.
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://d8j0ntlcm91z4.cloudfront.net; media-src 'self' https://d8j0ntlcm91z4.cloudfront.net; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Što pripremiti prije izrade web stranice: kontrolni popis | KreirAI</title>
+<meta name="description" content="Logo, fotografije, usluge, domena i još četiri stvari koje trebate pripremiti da vaša nova web stranica bude gotova za 10 dana, a ne za tri mjeseca.">
+<link rel="canonical" href="https://kreirai.hr/sto-pripremiti-prije-izrade-web-stranice.html">
+
+<!-- Social share preview (link thumbnail) -->
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:section" content="Digitalni marketing">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:url" content="https://kreirai.hr/sto-pripremiti-prije-izrade-web-stranice.html">
+<meta property="og:site_name" content="KreirAI">
+<meta property="og:title" content="Što pripremiti prije izrade web stranice: kontrolni popis">
+<meta property="og:description" content="Logo, fotografije, usluge, domena i još četiri stvari koje trebate pripremiti da vaša nova web stranica bude gotova za 10 dana, a ne za tri mjeseca.">
+<meta property="og:image" content="https://kreirai.hr/blog-priprema-thumb.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Kontrolni popis za izradu web stranice s prekriženim stavkama i maskota Pikso">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Što pripremiti prije izrade web stranice: kontrolni popis">
+<meta name="twitter:description" content="Logo, fotografije, usluge, domena i još četiri stvari koje trebate pripremiti da vaša nova web stranica bude gotova za 10 dana, a ne za tri mjeseca.">
+<meta name="twitter:image" content="https://kreirai.hr/blog-priprema-thumb.jpg">
+
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-180.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arcade.css?v=26">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kreirai.hr/sto-pripremiti-prije-izrade-web-stranice.html#article",
+      "mainEntityOfPage": "https://kreirai.hr/sto-pripremiti-prije-izrade-web-stranice.html",
+      "headline": "Što pripremiti prije izrade web stranice: kontrolni popis",
+      "description": "Logo, fotografije, usluge, domena i još četiri stvari koje trebate pripremiti da vaša nova web stranica bude gotova za 10 dana, a ne za tri mjeseca.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://kreirai.hr/blog-priprema-thumb.jpg",
+        "width": 1200,
+        "height": 675
+      },
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "inLanguage": "hr",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "url": "https://kreirai.hr/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://kreirai.hr/logo-512.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://kreirai.hr/blog.html#blog",
+        "name": "KreirAI blog"
+      },
+      "keywords": "izrada web stranice priprema, što pripremiti za web stranicu, kontrolni popis web stranica, web stranica za obrt"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kreirai.hr/sto-pripremiti-prije-izrade-web-stranice.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Početna",
+          "item": "https://kreirai.hr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://kreirai.hr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Priprema za izradu stranice",
+          "item": "https://kreirai.hr/sto-pripremiti-prije-izrade-web-stranice.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="no-js">
+<a class="sr-only" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="nav" id="top">
+  <a class="nav__logo" href="/" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+  <nav class="nav__links" aria-label="Glavni izbornik">
+    <a href="/">Početna</a>
+    <a href="usluge.html">Usluge</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="blog.html" aria-current="page">Blog</a>
+    <a href="onama.html">O nama</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="faq.html">Pitanja</a>
+  </nav>
+  <span class="nav__spacer"></span>
+  <a class="nav__cta" href="kontakt.html" data-snd="coin">Zatražite <span>ponudu</span></a>
+  <button class="nav__burger" id="burger" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobilni izbornik">
+  <a href="/">Početna</a>
+  <a href="usluge.html">Usluge</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="blog.html">Blog</a>
+  <a href="onama.html">O nama</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="faq.html">Pitanja</a>
+  <a class="btn btn--lemon" href="kontakt.html">Zatražite ponudu</a>
+  <div class="menu__contact"><a href="tel:+385925010329">Nazovite: 092 501 0329</a><a href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B385925010329">Viber</a></div>
+</nav>
+
+<main id="sadrzaj">
+<section class="phero" style="padding-bottom:110px">
+  <div class="wrap post">
+    <nav aria-label="Putanja" class="post-crumbs">
+<a href="/">Početna</a><span aria-hidden="true">/</span><a href="blog.html">Blog</a><span aria-hidden="true">/</span><span>Priprema za izradu stranice</span>
+</nav>
+    <h1 class="post-title rv">Što pripremiti prije izrade web stranice: kontrolni popis</h1>
+    <div class="post-meta">
+<time datetime="2026-11-30">30. studenoga 2026.</time><i aria-hidden="true"></i><span>KreirAI</span><i aria-hidden="true"></i><span>4 min čitanja</span>
+</div>
+  </div>
+</section>
+<div class="post-wrap sec--grid" data-ach="Čitate blog članak" id="clanak">
+  <div class="wrap post">
+    <figure class="post-cover rv" style="margin-top:-150px"><img src="blog-priprema-thumb.jpg" alt="Kontrolni popis za izradu web stranice s prekriženim stavkama i maskota Pikso" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+    <div class="post-body">
+<div class="post-answer">
+<span class="label">Kratki odgovor</span>
+<p>Prije izrade web stranice pripremite osnovne podatke obrta, logo, nekoliko dobrih fotografija, popis usluga s okvirnim cijenama, kratak tekst o sebi, recenzije, podatke o domeni i dvije-tri stranice koje vam se sviđaju. Kad je to spremno, izrada ne zapinje na čekanju materijala. Stranica tada može biti <strong>gotova za 10 dana</strong>, a ne za tri mjeseca.</p>
+</div>
+<p>Najčešći razlog zašto izrada web stranice traje predugo nije programiranje. To je čekanje: na fotografije, na tekst o usluzi, na odgovor tko ima pristup staroj domeni. Svaki takav dan odgađa trenutak kad stranica počne donositi upite.</p>
+<p>Zato smo složili kontrolni popis. Ne morate imati sve savršeno, ali što više stavki prekrižite prije prvog razgovora s izvođačem, to brže i jeftinije dolazite do gotove stranice.</p>
+<h2 id="popis">Kontrolni popis: 8 stvari za pripremiti</h2>
+<div class="post-gsteps">
+<section aria-labelledby="c-1" class="post-gstep">
+<span aria-hidden="true" class="n">1</span>
+<h3 id="c-1">Osnovni podaci obrta</h3>
+<p>Puni naziv obrta, OIB, adresa, radno vrijeme, broj mobitela i adresa e-pošte. Ti podaci idu u podnožje stranice, na stranicu za kontakt i u vaš <a href="google-profil-tvrtke.html">Google profil tvrtke</a>, pa moraju biti posvuda jednaki.</p>
+</section>
+<section aria-labelledby="c-2" class="post-gstep">
+<span aria-hidden="true" class="n">2</span>
+<h3 id="c-2">Logo i boje</h3>
+<p>Ako imate logo, potražite datoteku u najboljoj kvaliteti, idealno vektorsku (SVG, PDF ili AI), a ne sliku izrezanu s Facebooka. Ako logo još nemate, to nije problem: brendiranje može biti dio projekta.</p>
+</section>
+<section aria-labelledby="c-3" class="post-gstep">
+<span aria-hidden="true" class="n">3</span>
+<h3 id="c-3">Fotografije vašeg rada</h3>
+<p>Prave fotografije vaših radova, ekipe, vozila ili prostora vrijede više od bilo koje stock fotografije. Kupci žele vidjeti koga zovu. Za početak je dovoljno 10 do 20 dobrih fotografija snimljenih mobitelom.</p>
+</section>
+<section aria-labelledby="c-4" class="post-gstep">
+<span aria-hidden="true" class="n">4</span>
+<h3 id="c-4">Popis usluga i okvirne cijene</h3>
+<p>Napišite što radite, za koga i na kojem području. Ako ne želite objaviti točne cijene, razmislite o cijenama „od“. Kupcima to pomaže da sami procijene odgovarate li im, a vama štedi pozive koji ne vode nikamo.</p>
+</section>
+<section aria-labelledby="c-5" class="post-gstep">
+<span aria-hidden="true" class="n">5</span>
+<h3 id="c-5">Nekoliko rečenica o vama</h3>
+<p>Koliko dugo radite, kako ste počeli i po čemu se razlikujete. Ne treba biti književno, dovoljno je iskreno. Bilješke na mobitelu ili glasovna poruka sasvim su dovoljne: tekst ćemo iz toga oblikovati zajedno.</p>
+</section>
+<section aria-labelledby="c-6" class="post-gstep">
+<span aria-hidden="true" class="n">6</span>
+<h3 id="c-6">Recenzije i reference</h3>
+<p>Google recenzije, poruke zadovoljnih kupaca i popis poznatijih klijenata ili projekata. Za tuđe fotografije i citate pitajte kupce smiju li se objaviti. Ako recenzija još nemate dovoljno, pogledajte naš vodič <a href="google-recenzije-za-male-tvrtke.html">kako dobiti više Google recenzija</a>.</p>
+</section>
+<section aria-labelledby="c-7" class="post-gstep">
+<span aria-hidden="true" class="n">7</span>
+<h3 id="c-7">Domena i pristupi</h3>
+<p>Imate li već domenu? Saznajte kod koga je registrirana, na čije ime i kada ističe. Isto vrijedi za staru stranicu i poslovnu e-poštu. Ako domenu tek birate, pročitajte <a href="registracija-hr-domene-za-obrt.html">kako odabrati i registrirati .hr domenu za obrt</a>.</p>
+</section>
+<section aria-labelledby="c-8" class="post-gstep">
+<span aria-hidden="true" class="n">8</span>
+<h3 id="c-8">Primjeri koji vam se sviđaju</h3>
+<p>Dvije-tri web stranice koje vam se sviđaju, ne nužno iz vaše branše, i jedna-dvije koje vam se ne sviđaju. Uz svaku napišite rečenicu zašto. To je najbrži način da izvođač shvati vaš ukus.</p>
+</section>
+</div>
+<div class="post-tip"><p><strong>Kako fotografirati mobitelom:</strong> snimajte po danjem svjetlu i bez bljeskalice, pobrišite leću i maknite nered iz kadra. Snimite i nekoliko vodoravnih fotografija, jer one najbolje stoje na vrhu stranice. Ako radite nešto što se mijenja, poput obnove, montaže ili uređenja, fotografije „prije i poslije“ su zlata vrijedne.</p></div>
+<h2 id="cilj">I jedno pitanje za kraj: što stranica treba napraviti?</h2>
+<p>Prije izrade odgovorite na jednostavno pitanje: što posjetitelj treba učiniti kad dođe na stranicu? Nazvati vas, poslati upit, rezervirati termin ili kupiti proizvod? Odgovor određuje kako će stranica biti složena, od glavnog gumba do redoslijeda sadržaja.</p>
+<h2 id="nemam">Što ako nešto nemam?</h2>
+<p>Ne čekajte da sve bude savršeno. Fotografije se mogu dodati kasnije, tekstove možemo pisati zajedno, a logo izraditi u sklopu projekta. Popis služi da znate što nedostaje i da to riješite odmah, a ne usred izrade.</p>
+<ul class="post-q">
+<li>Imam li sve podatke obrta na jednom mjestu?</li>
+<li>Imam li logo u dobroj kvaliteti?</li>
+<li>Imam li barem 10 svojih fotografija?</li>
+<li>Znam li kod koga mi je domena i na čije je ime?</li>
+<li>Znam li što posjetitelj na stranici treba napraviti?</li>
+</ul>
+<h2 id="primjer">Primjer: frizerski salon iz Vukovara</h2>
+<div class="post-example">
+<p>(Izmišljeni primjer za ilustraciju.) Ana vodi frizerski salon i želi stranicu prije sezone vjenčanja. U jednoj večeri skupi podatke obrta, cjenik koji već visi u salonu i dvadesetak fotografija frizura s Instagrama. U poruci napiše tri rečenice o tome kako je otvorila salon i pošalje dvije stranice salona koje joj se sviđaju.</p>
+<p>Domena još ne postoji, pa je odabere u prvom razgovoru. Cilj stranice je jasan: rezervacija termina preko WhatsAppa. Budući da je sve spremno odmah, stranica je gotova unutar dva tjedna od prvog razgovora.</p>
+</div>
+<h2 id="zakljucak">Zaključak</h2>
+<p>Dobra priprema ne traži mnogo vremena, ali uštedi tjedne čekanja. Pripremite podatke, logo, fotografije, usluge, priču o sebi, recenzije, domenu i primjere. Do gotove stranice tada dolazite brže, a rezultat bolje predstavlja vaš posao.</p>
+<div class="post-cta">
+<h3>Spremni ste? Krenimo.</h3>
+<p>Pošaljite nam ono što imate, čak i ako nije sve. Zajedno ćemo popuniti praznine, a stranica može biti online za 10 dana. Pišite na <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> ili nazovite <a href="tel:+385925010329">092 501 0329</a>.</p>
+<div class="btn-row">
+<a class="btn btn--ink" href="kontakt.html">Javite nam se <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn--white" href="koliko-kosta-web-stranica-za-obrt.html">Koliko košta stranica?</a>
+</div>
+</div>
+<a class="post-related" href="koliko-kosta-web-stranica-za-obrt.html">
+<small>Pročitajte i</small>
+<strong>Koliko košta web stranica za obrt u 2026. i na što paziti? →</strong>
+</a>
+<a class="post-related" href="registracija-hr-domene-za-obrt.html">
+<small>Pročitajte i</small>
+<strong>Kako odabrati i registrirati .hr domenu za obrt →</strong>
+</a>
+</div>
+    <p class="post-back"><a class="btn btn--white" href="blog.html">← Svi članci</a></p>
+  </div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot__mark" aria-hidden="true"><div>
+    <span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span>
+  </div></div>
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="nav__logo" href="/" style="height:52px;border-radius:8px" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+      <nav aria-label="Podnožje">
+        <a href="usluge.html">Usluge</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="onama.html">O nama</a><a href="kontakt.html">Kontakt</a><a href="faq.html">Pitanja</a>
+        <a href="uvjeti.html">Uvjeti korištenja</a><a href="privatnost.html">Pravila privatnosti</a><a href="cjenik.xml">Cjenik (XML)</a><a href="cjenik.csv">Cjenik (CSV)</a>
+      </nav>
+      <span>© 2026 KreirAI. Sva prava pridržana.</span>
+    </div>
+    <div class="foot__contact">
+      <a class="fc fc--tel" href="tel:+385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>092 501 0329</a>
+      <a class="fc fc--wa" href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>WhatsApp</a>
+      <a class="fc fc--vb" href="viber://chat?number=%2B385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>Viber</a>
+    </div>
+    <div class="foot__soc">
+      <span class="foot__soc-l">Pratite nas:</span>
+      <a class="fs fs--ig" href="https://www.instagram.com/kreirai.hr/" target="_blank" rel="noopener" aria-label="KreirAI na Instagramu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+      <a class="fs fs--fb" href="https://www.facebook.com/profile.php?id=61595011559328" target="_blank" rel="noopener" aria-label="KreirAI na Facebooku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.2h-3V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.2H7.7v3.2h2.6V21z"/></svg><span>Facebook</span></a>
+      <a class="fs fs--tt" href="https://www.tiktok.com/@kreirai.hr" target="_blank" rel="noopener" aria-label="KreirAI na TikToku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.2 3c.3 2.3 1.7 3.8 4 4v3.1a7.3 7.3 0 0 1-4-1.2v6.3A5.8 5.8 0 1 1 10.4 9.4v3.2a2.7 2.7 0 1 0 2.7 2.6V3z"/></svg><span>TikTok</span></a>
+    </div>
+    <div class="foot__danger"><button type="button" class="dont" id="dontBtn">Nikako ne stiskajte ovo</button></div>
+    <div class="foot__legal">
+      <p><strong>KreirAI, obrt za računalno stvaralaštvo</strong>, vl. Tomislav Janković · Osijek, Hrvatska · <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> · <a href="tel:+385925010329">092 501 0329</a></p>
+      <p>Nismo u sustavu PDV-a — PDV nije obračunat temeljem čl. 90. st. 1. Zakona o PDV-u. Sve navedene cijene su konačne.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="hud" id="hud" role="region" aria-label="Igrica: bodovi">
+  <div class="hud__score"><small>BODOVI</small><b id="score">000000</b></div>
+  <button type="button" id="sndBtn" aria-pressed="false">🔈 Zvuk</button>
+  <button type="button" class="hud__ach" id="achBtn" aria-label="Otključana postignuća">🏆 <span id="achN">0</span></button>
+  <button type="button" class="hud__min" id="hudMin" aria-label="Sakrij traku s bodovima">–</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><small>Postignuće otključano</small><strong id="toastT">—</strong><em id="toastP">+0</em></div>
+<div class="msg" id="msg" role="status" aria-live="polite" aria-hidden="true">
+  <div class="msg__bar" id="msgBar"><span>1 nova poruka <em>(baci me)</em></span><button class="msg__x" type="button" id="msgX" aria-label="Zatvori poruku">×</button></div>
+  <div class="msg__body"><span class="msg__ico" aria-hidden="true">!</span><div><strong id="msgFrom">Od: vašeg telefona</strong><p id="msgTxt">„Zašto više ne zvonim?“</p></div></div>
+  <div class="msg__btns"><a href="kontakt.html" id="msgGo" data-snd="coin">Obratite se KreirAI-ju</a><button type="button" id="msgC">Zatvori</button></div>
+</div>
+<div id="cookieBanner" class="cookie" hidden role="dialog" aria-live="polite" aria-label="Obavijest o kolačićima">
+  <strong>Kolačić? 🍪</strong>
+  <p>Ova stranica koristi kolačiće/lokalnu pohranu nužnu za rad (npr. pamćenje bodova i postavki). Nastavkom korištenja pristajete na to. Više u <a href="privatnost.html">Pravilima privatnosti</a>.</p>
+  <button id="cookieAccept" type="button" class="btn btn--ink">Slažem se</button>
+</div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+<div class="boom" id="boom" role="alertdialog" aria-modal="true" aria-labelledby="boomT" hidden>
+  <button type="button" class="boom__fix" id="boomFix">↺ Popravi stranicu</button>
+  <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
+</div>
+
+<script src="arcade.js?v=26"></script>
+</body>
+</html>
