@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<script>
+  // SEO: jedna adresa po stranici. GitHub Pages ne zna raditi 301
+  // preusmjeravanja, pa svaku "drugu" adresu iste stranice odmah
+  // prebacujemo na službenu (ista kao <link rel="canonical">):
+  // www.kreirai.hr → kreirai.hr, /index.html → /, /portfolio → /portfolio.html
+  (function () {
+    var h = location.hostname;
+    if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
+    var p = location.pathname, n = p;
+    if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice)\/?$/);
+    if (m) n = '/' + m[1] + '.html';
+    if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
+  })();
+</script>
+<script>
+  // Spriječi preglednik da pri osvježavanju (refresh) stranice vrati
+  // korisnika na mjesto gdje je zadnje skrolao — stranica uvijek kreće
+  // od vrha. Mora se postaviti što prije, prije nego preglednik stigne
+  // primijeniti svoje zadano ponašanje vraćanja scroll pozicije.
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://d8j0ntlcm91z4.cloudfront.net; media-src 'self' https://d8j0ntlcm91z4.cloudfront.net; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kako se pojaviti u AI odgovorima na Googleu: vodič za obrtnike | KreirAI</title>
+<meta name="description" content="AI Overviews i AI Mode ne traže tajne trikove. 7 koraka kojima obrtnik povećava šanse da ga Google navede kao izvor u AI odgovoru.">
+<link rel="canonical" href="https://kreirai.hr/ai-pretrazivanje-za-obrtnike.html">
+
+<!-- Social share preview (link thumbnail) -->
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-01">
+<meta property="article:section" content="Digitalni marketing">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:url" content="https://kreirai.hr/ai-pretrazivanje-za-obrtnike.html">
+<meta property="og:site_name" content="KreirAI">
+<meta property="og:title" content="Kako se pojaviti u AI odgovorima na Googleu: vodič za obrtnike">
+<meta property="og:description" content="AI Overviews i AI Mode ne traže tajne trikove. 7 koraka kojima obrtnik povećava šanse da ga Google navede kao izvor u AI odgovoru.">
+<meta property="og:image" content="https://kreirai.hr/blog-ai-thumb.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Google AI odgovor koji kao izvor navodi stranicu lokalnog obrta, uz maskotu Pikso">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kako se pojaviti u AI odgovorima na Googleu: vodič za obrtnike">
+<meta name="twitter:description" content="AI Overviews i AI Mode ne traže tajne trikove. 7 koraka kojima obrtnik povećava šanse da ga Google navede kao izvor u AI odgovoru.">
+<meta name="twitter:image" content="https://kreirai.hr/blog-ai-thumb.jpg">
+
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-180.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arcade.css?v=27">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kreirai.hr/ai-pretrazivanje-za-obrtnike.html#article",
+      "mainEntityOfPage": "https://kreirai.hr/ai-pretrazivanje-za-obrtnike.html",
+      "headline": "Kako se pojaviti u AI odgovorima na Googleu: vodič za obrtnike",
+      "description": "AI Overviews i AI Mode ne traže tajne trikove. 7 koraka kojima obrtnik povećava šanse da ga Google navede kao izvor u AI odgovoru.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://kreirai.hr/blog-ai-thumb.jpg",
+        "width": 1200,
+        "height": 675
+      },
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "inLanguage": "hr",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "url": "https://kreirai.hr/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://kreirai.hr/logo-512.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://kreirai.hr/blog.html#blog",
+        "name": "KreirAI blog"
+      },
+      "keywords": "AI pretraživanje, AI Overviews, Google AI Mode, lokalni SEO za obrtnike, kako se pojaviti u AI odgovorima"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kreirai.hr/ai-pretrazivanje-za-obrtnike.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Početna",
+          "item": "https://kreirai.hr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://kreirai.hr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI pretraživanje",
+          "item": "https://kreirai.hr/ai-pretrazivanje-za-obrtnike.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="no-js">
+<a class="sr-only" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="nav" id="top">
+  <a class="nav__logo" href="/" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+  <nav class="nav__links" aria-label="Glavni izbornik">
+    <a href="/">Početna</a>
+    <a href="usluge.html">Usluge</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="blog.html" aria-current="page">Blog</a>
+    <a href="onama.html">O nama</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="faq.html">Pitanja</a>
+  </nav>
+  <span class="nav__spacer"></span>
+  <a class="nav__cta" href="kontakt.html" data-snd="coin">Zatražite <span>ponudu</span></a>
+  <button class="nav__burger" id="burger" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobilni izbornik">
+  <a href="/">Početna</a>
+  <a href="usluge.html">Usluge</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="blog.html">Blog</a>
+  <a href="onama.html">O nama</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="faq.html">Pitanja</a>
+  <a class="btn btn--lemon" href="kontakt.html">Zatražite ponudu</a>
+  <div class="menu__contact"><a href="tel:+385925010329">Nazovite: 092 501 0329</a><a href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B385925010329">Viber</a></div>
+</nav>
+
+<main id="sadrzaj">
+<section class="phero" style="padding-bottom:110px">
+  <div class="wrap post">
+    <nav aria-label="Putanja" class="post-crumbs">
+<a href="/">Početna</a><span aria-hidden="true">/</span><a href="blog.html">Blog</a><span aria-hidden="true">/</span><span>AI pretraživanje</span>
+</nav>
+    <h1 class="post-title rv">Kako se pojaviti u AI odgovorima na Googleu: vodič za obrtnike</h1>
+    <div class="post-meta">
+<time datetime="2026-12-01">1. prosinca 2026.</time><i aria-hidden="true"></i><span>KreirAI</span><i aria-hidden="true"></i><span>4 min čitanja</span>
+</div>
+  </div>
+</section>
+<div class="post-wrap sec--grid" data-ach="Čitate blog članak" id="clanak">
+  <div class="wrap post">
+    <figure class="post-cover rv" style="margin-top:-150px"><img src="blog-ai-thumb.jpg" alt="Google AI odgovor koji kao izvor navodi stranicu lokalnog obrta, uz maskotu Pikso" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+    <div class="post-body">
+<div class="post-answer">
+<span class="label">Kratki odgovor</span>
+<p>Za AI odgovore na Googleu (AI Overviews i AI Mode) <strong>ne trebate posebne trikove, datoteke ni oznake</strong>. Google navodi da vrijede iste osnove kao za običnu pretragu. Stranica mora biti indeksirana i imati koristan sadržaj napisan kao tekst, a ne skriven u slikama. Trebaju joj i dobro korisničko iskustvo te ažuran Google profil tvrtke. Obrtnik koji te osnove ima posložene ima dobre šanse da se pojavi i kao izvor u AI odgovoru.</p>
+</div>
+<p>Sve više ljudi Googleu ne upisuje dvije riječi, nego postavlja cijelo pitanje: „Koliko košta zamjena bojlera u Osijeku?“ ili „Tko radi PVC stolariju u blizini?“. Umjesto popisa poveznica, na vrhu se sve češće pojavljuje sažeti odgovor koji je složila umjetna inteligencija. Uz taj odgovor stoje poveznice na stranice iz kojih je informacija uzeta.</p>
+<p>Pitanje za vlasnika obrta glasi: kako da baš moja stranica bude jedna od tih poveznica? Dobra vijest je da odgovor nije tajna.</p>
+<h2 id="sto-kaze-google">Što o tome kaže sam Google</h2>
+<p>U službenim uputama za vlasnike stranica Google jasno piše da za pojavljivanje u AI Overviews i AI Modeu <strong>nema dodatnih zahtjeva</strong>. Stranica mora biti indeksirana i smjeti se prikazati u pretrazi s isječkom teksta. Google također naglašava da ne treba izrađivati nove „AI datoteke“ ni posebne strukturirane podatke.</p>
+<div class="post-warn"><p>Budite oprezni s ponudama „optimizacije za ChatGPT“ ili „AI SEO paketa“ koji obećavaju tajne trikove. Prema Googleovim uputama, temelj je isti kao i do sada: <strong>dobra, korisna i tehnički ispravna stranica</strong>.</p></div>
+<h2 id="koraci">7 koraka do vidljivosti u AI odgovorima</h2>
+<div class="post-gsteps">
+<section aria-labelledby="a-1" class="post-gstep">
+<span aria-hidden="true" class="n">1</span>
+<h3 id="a-1">Provjerite vidi li vas Google uopće</h3>
+<p>U Google upišite <strong>site:vasadomena.hr</strong>. Ako se ne pojavi nijedna vaša stranica, ni AI vas ne može citirati. Za detaljniji pregled besplatno postavite Google Search Console, gdje vidite koje su stranice indeksirane i ima li grešaka.</p>
+</section>
+<section aria-labelledby="a-2" class="post-gstep">
+<span aria-hidden="true" class="n">2</span>
+<h3 id="a-2">Odgovorite na pitanja koja kupci stvarno postavljaju</h3>
+<p>Zapišite pitanja koja vam ljudi postavljaju telefonom: koliko košta, koliko traje, radite li vikendom, dolazite li u moje mjesto. Svako zaslužuje jasan odgovor na stranici, na primjer u odjeljku čestih pitanja. AI odgovori upravo takve jasne odgovore najlakše prepoznaju i koriste.</p>
+</section>
+<section aria-labelledby="a-3" class="post-gstep">
+<span aria-hidden="true" class="n">3</span>
+<h3 id="a-3">Važne informacije pišite kao tekst</h3>
+<p>Cjenik objavljen kao fotografija ili PDF letak, radno vrijeme ugrađeno u sliku, usluge nabrojane samo na banneru: sve to tražilici teško je ili nemoguće pročitati. Google izričito preporučuje da važan sadržaj bude dostupan u tekstualnom obliku.</p>
+</section>
+<section aria-labelledby="a-4" class="post-gstep">
+<span aria-hidden="true" class="n">4</span>
+<h3 id="a-4">Neka podaci obrta svugdje budu isti</h3>
+<p>Naziv, adresa, broj telefona i radno vrijeme moraju biti jednaki na web stranici, u <a href="google-profil-tvrtke.html">Google profilu tvrtke</a> i na društvenim mrežama. Google preporučuje da informacije u profilu tvrtke budu ažurne. Proturječni podaci zbunjuju i kupce i tražilice.</p>
+</section>
+<section aria-labelledby="a-5" class="post-gstep">
+<span aria-hidden="true" class="n">5</span>
+<h3 id="a-5">Skupljajte recenzije</h3>
+<p>Recenzije su za lokalne obrte jedan od najjačih signala povjerenja, a kupci ih čitaju prije poziva. Kako ih skupljati unutar pravila, opisali smo u vodiču <a href="google-recenzije-za-male-tvrtke.html">kako dobiti više Google recenzija</a>.</p>
+</section>
+<section aria-labelledby="a-6" class="post-gstep">
+<span aria-hidden="true" class="n">6</span>
+<h3 id="a-6">Pobrinite se za dobro iskustvo na mobitelu</h3>
+<p>Google među preporukama navodi i dobro korisničko iskustvo. Stranica se mora brzo otvarati, dobro izgledati na mobitelu i omogućiti da kupac nazove jednim dodirom. Kako provjeriti brzinu, opisali smo u zasebnom vodiču <a href="brzina-web-stranice.html">o brzini web stranice</a>.</p>
+</section>
+<section aria-labelledby="a-7" class="post-gstep">
+<span aria-hidden="true" class="n">7</span>
+<h3 id="a-7">Strukturirani podaci, ali iskreni</h3>
+<p>Strukturirani podaci tražilici u strojnom obliku opisuju tko ste, gdje radite i čime se bavite. Nisu uvjet za AI odgovore, ali pomažu tražilici razumjeti stranicu. Važno je samo da odgovaraju onome što stvarno piše na stranici.</p>
+</section>
+</div>
+<h2 id="primjer">Primjer: električar iz Slavonskog Broda</h2>
+<div class="post-example">
+<p>(Izmišljeni primjer za ilustraciju.) Ivan ima stranicu s jednom rečenicom „Nudimo sve električarske usluge“ i cjenikom u obliku fotografije. Kad netko pita Google koliko košta ugradnja punjača za električni auto u Slavonskom Brodu, Ivanova stranica nema što ponuditi.</p>
+<p>Ivan zato doda zasebnu podstranicu za ugradnju punjača. Na njoj u tekstu objasni što ugradnja uključuje, koliko okvirno traje i košta te u kojim mjestima radi. Doda i nekoliko čestih pitanja s odgovorima. Stranica tako postane konkretan, koristan izvor upravo za pitanje koje ljudi postavljaju.</p>
+</div>
+<h2 id="zablude">Česte zablude</h2>
+<ul class="post-q">
+<li><strong>„Za AI trebam posebnu datoteku ili kod.“</strong> Prema Googleu, ne trebate. Nisu potrebne nove AI datoteke ni posebne oznake.</li>
+<li><strong>„AI odgovori znače da nitko više neće otvarati stranice.“</strong> Uz AI odgovor prikazuju se poveznice na izvore, a kupac koji želi nazvati majstora i dalje traži broj i dojam o vama.</li>
+<li><strong>„To je samo za velike tvrtke.“</strong> Lokalna pitanja („u blizini“, „u Osijeku“) prilika su upravo za male obrte s jasnom i korisnom stranicom.</li>
+<li><strong>„Dovoljan mi je Facebook.“</strong> Sadržaj na društvenim mrežama tražilicama je teže dostupan. Više o tome pročitajte u tekstu <a href="web-stranica-ili-facebook-stranica.html">web stranica ili samo Facebook stranica</a>.</li>
+</ul>
+<h2 id="zakljucak">Zaključak</h2>
+<p>AI pretraživanje ne traži čarobne trikove, nego dobro složene osnove. Stranica treba biti vidljiva Googleu i jasno odgovarati na pitanja kupaca, i to u obliku teksta. Podaci obrta moraju biti točni i svugdje isti, a stranica brza na mobitelu. To je ono što pomaže i u klasičnoj pretrazi, a sada i u AI odgovorima.</p>
+<div class="post-cta">
+<h3>Želite stranicu koju Google i AI razumiju?</h3>
+<p>Izrađujemo stranice s jasnim tekstom, čestim pitanjima, strukturiranim podacima i osnovnim SEO-om. Gotove su za 10 dana. Pišite nam na <a href="mailto:info@kreirai.hr">info@kreirai.hr</a>.</p>
+<div class="btn-row">
+<a class="btn btn--ink" href="kontakt.html">Javite nam se <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn--white" href="usluge.html">Pogledajte ponudu</a>
+</div>
+</div>
+<a class="post-related" href="google-profil-tvrtke.html">
+<small>Pročitajte i</small>
+<strong>Google profil tvrtke: 7 koraka do više lokalnih kupaca →</strong>
+</a>
+<a class="post-related" href="brzina-web-stranice.html">
+<small>Pročitajte i</small>
+<strong>Je li vaša web stranica prespora? Provjerite u 5 minuta →</strong>
+</a>
+<div class="post-sources">
+<h2>Izvori</h2>
+<ul class="post-list">
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener" target="_blank">Google Search Central: AI features and your website</a></li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener" target="_blank">Google Search Central: Creating helpful, reliable, people-first content</a></li>
+</ul>
+</div>
+</div>
+    <p class="post-back"><a class="btn btn--white" href="blog.html">← Svi članci</a></p>
+  </div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot__mark" aria-hidden="true"><div>
+    <span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span>
+  </div></div>
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="nav__logo" href="/" style="height:52px;border-radius:8px" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+      <nav aria-label="Podnožje">
+        <a href="usluge.html">Usluge</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="onama.html">O nama</a><a href="kontakt.html">Kontakt</a><a href="faq.html">Pitanja</a>
+        <a href="uvjeti.html">Uvjeti korištenja</a><a href="privatnost.html">Pravila privatnosti</a><a href="cjenik.xml">Cjenik (XML)</a><a href="cjenik.csv">Cjenik (CSV)</a>
+      </nav>
+      <span>© 2026 KreirAI. Sva prava pridržana.</span>
+    </div>
+    <div class="foot__contact">
+      <a class="fc fc--tel" href="tel:+385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>092 501 0329</a>
+      <a class="fc fc--wa" href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>WhatsApp</a>
+      <a class="fc fc--vb" href="viber://chat?number=%2B385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>Viber</a>
+    </div>
+    <div class="foot__soc">
+      <span class="foot__soc-l">Pratite nas:</span>
+      <a class="fs fs--ig" href="https://www.instagram.com/kreirai.hr/" target="_blank" rel="noopener" aria-label="KreirAI na Instagramu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+      <a class="fs fs--fb" href="https://www.facebook.com/profile.php?id=61595011559328" target="_blank" rel="noopener" aria-label="KreirAI na Facebooku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.2h-3V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.2H7.7v3.2h2.6V21z"/></svg><span>Facebook</span></a>
+      <a class="fs fs--tt" href="https://www.tiktok.com/@kreirai.hr" target="_blank" rel="noopener" aria-label="KreirAI na TikToku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.2 3c.3 2.3 1.7 3.8 4 4v3.1a7.3 7.3 0 0 1-4-1.2v6.3A5.8 5.8 0 1 1 10.4 9.4v3.2a2.7 2.7 0 1 0 2.7 2.6V3z"/></svg><span>TikTok</span></a>
+    </div>
+    <div class="foot__danger"><button type="button" class="dont" id="dontBtn">Nikako ne stiskajte ovo</button></div>
+    <div class="foot__legal">
+      <p><strong>KreirAI, obrt za računalno stvaralaštvo</strong>, vl. Tomislav Janković · Osijek, Hrvatska · <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> · <a href="tel:+385925010329">092 501 0329</a></p>
+      <p>Nismo u sustavu PDV-a — PDV nije obračunat temeljem čl. 90. st. 1. Zakona o PDV-u. Sve navedene cijene su konačne.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="hud" id="hud" role="region" aria-label="Igrica: bodovi">
+  <div class="hud__score"><small>BODOVI</small><b id="score">000000</b></div>
+  <button type="button" id="sndBtn" aria-pressed="false">🔈 Zvuk</button>
+  <button type="button" class="hud__ach" id="achBtn" aria-label="Otključana postignuća">🏆 <span id="achN">0</span></button>
+  <button type="button" class="hud__min" id="hudMin" aria-label="Sakrij traku s bodovima">–</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><small>Postignuće otključano</small><strong id="toastT">—</strong><em id="toastP">+0</em></div>
+<div class="msg" id="msg" role="status" aria-live="polite" aria-hidden="true">
+  <div class="msg__bar" id="msgBar"><span>1 nova poruka <em>(baci me)</em></span><button class="msg__x" type="button" id="msgX" aria-label="Zatvori poruku">×</button></div>
+  <div class="msg__body"><span class="msg__ico" aria-hidden="true">!</span><div><strong id="msgFrom">Od: vašeg telefona</strong><p id="msgTxt">„Zašto više ne zvonim?“</p></div></div>
+  <div class="msg__btns"><a href="kontakt.html" id="msgGo" data-snd="coin">Obratite se KreirAI-ju</a><button type="button" id="msgC">Zatvori</button></div>
+</div>
+<div id="cookieBanner" class="cookie" hidden role="dialog" aria-live="polite" aria-label="Obavijest o kolačićima">
+  <strong>Kolačić? 🍪</strong>
+  <p>Ova stranica koristi kolačiće/lokalnu pohranu nužnu za rad (npr. pamćenje bodova i postavki). Nastavkom korištenja pristajete na to. Više u <a href="privatnost.html">Pravilima privatnosti</a>.</p>
+  <button id="cookieAccept" type="button" class="btn btn--ink">Slažem se</button>
+</div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+<div class="boom" id="boom" role="alertdialog" aria-modal="true" aria-labelledby="boomT" hidden>
+  <button type="button" class="boom__fix" id="boomFix">↺ Popravi stranicu</button>
+  <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
+</div>
+
+<script src="arcade.js?v=27"></script>
+</body>
+</html>
