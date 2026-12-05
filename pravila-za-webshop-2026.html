@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<script>
+  // SEO: jedna adresa po stranici. GitHub Pages ne zna raditi 301
+  // preusmjeravanja, pa svaku "drugu" adresu iste stranice odmah
+  // prebacujemo na službenu (ista kao <link rel="canonical">):
+  // www.kreirai.hr → kreirai.hr, /index.html → /, /portfolio → /portfolio.html
+  (function () {
+    var h = location.hostname;
+    if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
+    var p = location.pathname, n = p;
+    if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike)\/?$/);
+    if (m) n = '/' + m[1] + '.html';
+    if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
+  })();
+</script>
+<script>
+  // Spriječi preglednik da pri osvježavanju (refresh) stranice vrati
+  // korisnika na mjesto gdje je zadnje skrolao — stranica uvijek kreće
+  // od vrha. Mora se postaviti što prije, prije nego preglednik stigne
+  // primijeniti svoje zadano ponašanje vraćanja scroll pozicije.
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://d8j0ntlcm91z4.cloudfront.net; media-src 'self' https://d8j0ntlcm91z4.cloudfront.net; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Webshop u 2026.: 5 pravila koja trgovina mora ispuniti | KreirAI</title>
+<meta name="description" content="Gumb za raskid ugovora, fiskalizacija svih računa, eRačun, cjenik u CSV-u i bazna cijena. Što se u 2026. promijenilo za webshopove i kontrolni popis.">
+<link rel="canonical" href="https://kreirai.hr/pravila-za-webshop-2026.html">
+
+<!-- Social share preview (link thumbnail) -->
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-05">
+<meta property="article:section" content="Digitalni marketing">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:url" content="https://kreirai.hr/pravila-za-webshop-2026.html">
+<meta property="og:site_name" content="KreirAI">
+<meta property="og:title" content="Webshop u 2026.: 5 pravila koja trgovina mora ispuniti">
+<meta property="og:description" content="Gumb za raskid ugovora, fiskalizacija svih računa, eRačun, cjenik u CSV-u i bazna cijena. Što se u 2026. promijenilo za webshopove i kontrolni popis.">
+<meta property="og:image" content="https://kreirai.hr/blog-webshop26-thumb.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Webshop s gumbom za raskid ugovora, fiskaliziranim računom i cjenikom u CSV-u, uz maskotu Pikso">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Webshop u 2026.: 5 pravila koja trgovina mora ispuniti">
+<meta name="twitter:description" content="Gumb za raskid ugovora, fiskalizacija svih računa, eRačun, cjenik u CSV-u i bazna cijena. Što se u 2026. promijenilo za webshopove i kontrolni popis.">
+<meta name="twitter:image" content="https://kreirai.hr/blog-webshop26-thumb.jpg">
+
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-180.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arcade.css?v=28">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kreirai.hr/pravila-za-webshop-2026.html#article",
+      "mainEntityOfPage": "https://kreirai.hr/pravila-za-webshop-2026.html",
+      "headline": "Webshop u 2026.: 5 pravila koja vaša trgovina mora ispuniti",
+      "description": "Gumb za raskid ugovora, fiskalizacija svih računa, eRačun, cjenik u CSV-u i bazna cijena. Što se u 2026. promijenilo za webshopove i kontrolni popis.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://kreirai.hr/blog-webshop26-thumb.jpg",
+        "width": 1200,
+        "height": 675
+      },
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "inLanguage": "hr",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "url": "https://kreirai.hr/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://kreirai.hr/logo-512.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://kreirai.hr/blog.html#blog",
+        "name": "KreirAI blog"
+      },
+      "keywords": "pravila za webshop 2026, gumb za raskid ugovora, fiskalizacija webshopa, cjenik csv xml, bazna cijena"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kreirai.hr/pravila-za-webshop-2026.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Početna",
+          "item": "https://kreirai.hr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://kreirai.hr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pravila za webshop 2026.",
+          "item": "https://kreirai.hr/pravila-za-webshop-2026.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="no-js">
+<a class="sr-only" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="nav" id="top">
+  <a class="nav__logo" href="/" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+  <nav class="nav__links" aria-label="Glavni izbornik">
+    <a href="/">Početna</a>
+    <a href="usluge.html">Usluge</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="blog.html" aria-current="page">Blog</a>
+    <a href="onama.html">O nama</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="faq.html">Pitanja</a>
+  </nav>
+  <span class="nav__spacer"></span>
+  <a class="nav__cta" href="kontakt.html" data-snd="coin">Zatražite <span>ponudu</span></a>
+  <button class="nav__burger" id="burger" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobilni izbornik">
+  <a href="/">Početna</a>
+  <a href="usluge.html">Usluge</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="blog.html">Blog</a>
+  <a href="onama.html">O nama</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="faq.html">Pitanja</a>
+  <a class="btn btn--lemon" href="kontakt.html">Zatražite ponudu</a>
+  <div class="menu__contact"><a href="tel:+385925010329">Nazovite: 092 501 0329</a><a href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B385925010329">Viber</a></div>
+</nav>
+
+<main id="sadrzaj">
+<section class="phero" style="padding-bottom:110px">
+  <div class="wrap post">
+    <nav aria-label="Putanja" class="post-crumbs">
+<a href="/">Početna</a><span aria-hidden="true">/</span><a href="blog.html">Blog</a><span aria-hidden="true">/</span><span>Pravila za webshop 2026.</span>
+</nav>
+    <h1 class="post-title rv">Webshop u 2026.: 5 pravila koja vaša trgovina mora ispuniti</h1>
+    <div class="post-meta">
+<time datetime="2026-12-05">5. prosinca 2026.</time><i aria-hidden="true"></i><span>KreirAI</span><i aria-hidden="true"></i><span>5 min čitanja</span>
+</div>
+  </div>
+</section>
+<div class="post-wrap sec--grid" data-ach="Čitate blog članak" id="clanak">
+  <div class="wrap post">
+    <figure class="post-cover rv" style="margin-top:-150px"><img src="blog-webshop26-thumb.jpg" alt="Webshop s gumbom za raskid ugovora, fiskaliziranim računom i cjenikom u CSV-u, uz maskotu Pikso" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+    <div class="post-body">
+<div class="post-answer">
+<span class="label">Kratki odgovor</span>
+<p>Pravila za webshopove u Hrvatskoj u 2026. znatno su se promijenila. Od 1. siječnja fiskaliziraju se <strong>svi računi građanima</strong>, bez obzira na način plaćanja. Od 19. lipnja webshop mora imati <strong>gumb za raskid ugovora</strong>. Od 17. studenoga na snazi su pravila o <strong>cjeniku u CSV ili XML obliku</strong> i isticanju bazne cijene. Za kupce tvrtke dolazi eRačun, a paušalisti ga izdaju od 1. siječnja 2027. Ako imate webshop, sada je dobar trenutak da ga provjerite.</p>
+</div>
+<p>Prije nekoliko godina za webshop je bilo dovoljno imati proizvode, košaricu i plaćanje. Danas online trgovina mora ispuniti i niz pravila o računima, cijenama i pravima kupaca, a 2026. donijela je više novosti nego obično.</p>
+<p>U ovom tekstu prolazimo kroz pet pravila koja se tiču gotovo svakog malog webshopa i dajemo kratak kontrolni popis. Ako webshop tek planirate, pročitajte i naš vodič <a href="izrada-webshopa-za-mali-posao.html">izrada webshopa za mali posao</a>.</p>
+<div class="post-warn"><p>Ovo je informativni pregled, a ne pravni ni porezni savjet. Neka pravila imaju iznimke ovisno o vrsti robe, kupcima i veličini poslovanja. Prije izmjena na webshopu provjerite detalje s knjigovođom ili pravnikom.</p></div>
+<h2 id="pravila">Pet pravila za webshop u 2026.</h2>
+<div class="post-gsteps">
+<section aria-labelledby="w-1" class="post-gstep">
+<span aria-hidden="true" class="n">1</span>
+<h3 id="w-1">Gumb za raskid ugovora (od 19. lipnja 2026.)</h3>
+<p>Kupac i dalje ima pravo odustati od kupnje na daljinu u roku od 14 dana. Novo je to da webshop mora imati posebnu, jasno označenu funkciju za raskid, primjerice s natpisom „Raskid ugovora“. Kupac preko nje na samoj stranici unese ili potvrdi svoje ime, podatke o narudžbi i adresu e-pošte. Postupak završava gumbom poput <strong>„Potvrditi raskid ugovora“</strong>.</p>
+<p>Trgovac zatim bez odgađanja šalje potvrdu, najčešće e-poštom, sa sadržajem izjave te datumom i vremenom slanja. Funkcija mora biti lako dostupna cijelo vrijeme dok traje rok za raskid. Obrazac i e-pošta i dalje postoje, ali nisu njezina zamjena.</p>
+</section>
+<section aria-labelledby="w-2" class="post-gstep">
+<span aria-hidden="true" class="n">2</span>
+<h3 id="w-2">Fiskalizacija svih računa građanima (od 1. siječnja 2026.)</h3>
+<p>Računi građanima fiskaliziraju se bez obzira na to plaća li kupac karticom, pouzećem ili uplatom na račun. To vrijedi i za paušalne obrtnike. U praksi webshop treba povezati s programom za izdavanje računa koji podržava fiskalizaciju, kako ne biste svaki račun izrađivali ručno.</p>
+</section>
+<section aria-labelledby="w-3" class="post-gstep">
+<span aria-hidden="true" class="n">3</span>
+<h3 id="w-3">eRačun za kupce tvrtke</h3>
+<p>Kad kod vas kupuje tvrtka ili drugi obrt, umjesto običnog računa u pravilu se izdaje eRačun. Obveznici PDV-a to rade od 1. siječnja 2026., a paušalni obrtnici i ostali izvan sustava PDV-a od 1. siječnja 2027. Detalje smo opisali u članku <a href="eracun-pausalni-obrt-2027.html">eRačun za paušalni obrt od 2027.</a></p>
+</section>
+<section aria-labelledby="w-4" class="post-gstep">
+<span aria-hidden="true" class="n">4</span>
+<h3 id="w-4">Cjenik u CSV ili XML obliku i bazna cijena (od 17. studenoga 2026.)</h3>
+<p>Prema dvama novim pravilnicima (NN 132/2026), trgovci na svojoj web stranici objavljuju cjenik kao datoteku koju programi mogu automatski pročitati, u formatu CSV ili XML. PDF, slika ili tablica na stranici nisu dovoljni. Kad se cijena promijeni, izmijenjeni cjenik objavljuje se isti dan.</p>
+<p>Uz maloprodajnu cijenu ističe se i bazna cijena, odnosno cijena koja je vrijedila na propisani referentni datum. Pravilnici predviđaju iznimke, primjerice za personalizirane i dinamički određene cijene. Dobar webshop cjenik može izrađivati automatski iz popisa proizvoda. Primjer takve datoteke je i naš <a href="cjenik.csv">cjenik u CSV obliku</a>.</p>
+</section>
+<section aria-labelledby="w-5" class="post-gstep">
+<span aria-hidden="true" class="n">5</span>
+<h3 id="w-5">Pravo na odustanak i pristupačnost</h3>
+<p>Pravo na odustanak od 14 dana mora biti jasno opisano u uvjetima kupnje. Za robu izrađenu prema specifikacijama kupca zakon predviđa iznimku, ali i nju treba jasno navesti.</p>
+<p>Webshopovi tvrtki koje nisu mikro subjekti (deset ili više zaposlenih ili promet veći od 2 milijuna eura) moraju ispunjavati i zahtjeve pristupačnosti. Čak i ako niste obveznik, pristupačna trgovina s dovoljnim kontrastom, opisima slika i obrascima koji rade bez miša jednostavno lakše prodaje.</p>
+</section>
+</div>
+<h2 id="popis">Kontrolni popis za vaš webshop</h2>
+<ul class="post-q">
+<li>Postoji li na stranici jasno označen gumb „Raskid ugovora“ i stiže li kupcu potvrda nakon raskida?</li>
+<li>Je li webshop povezan s programom koji izdaje fiskalizirane račune za svaku narudžbu?</li>
+<li>Znate li kako ćete od 2027. izdavati eRačune kupcima koji su tvrtke?</li>
+<li>Objavljujete li cjenik u CSV ili XML obliku i ažurira li se kad promijenite cijenu?</li>
+<li>Jesu li uvjeti kupnje, pravo na odustanak i iznimke napisani jasno i ažurno?</li>
+</ul>
+<div class="post-tip"><p><strong>Napravite probnu kupnju</strong> od početka do kraja: dodajte proizvod u košaricu, platite, provjerite stiže li potvrda s fiskaliziranim računom, a zatim isprobajte i raskid preko gumba. Najbolje je to napraviti na mobitelu, jer s njega dolazi velik dio kupaca. Usput <a href="brzina-web-stranice.html">provjerite i brzinu stranice</a>.</p></div>
+<h2 id="primjer">Primjer: mala pržionica kave iz Osijeka</h2>
+<div class="post-example">
+<p>(Izmišljeni primjer za ilustraciju.) Pržionica prodaje kavu preko webshopa, uglavnom građanima, ali i nekoliko kafića redovito naručuje. Do sada su račune za uplate na račun izrađivali ručno.</p>
+<p>Pri provjeri webshopa povežu ga s programom za račune koji fiskalizira svaku narudžbu automatski. Dodaju gumb za raskid ugovora i uključe automatsko generiranje cjenika u CSV-u. Za kafiće dogovore s knjigovođom kako će od siječnja izdavati eRačune. Nakon jednog popodneva sređivanja webshop je usklađen, a ručnog posla oko računa ima manje nego prije.</p>
+</div>
+<h2 id="zakljucak">Zaključak</h2>
+<p>Pravila za online prodaju u 2026. postala su stroža, ali i jasnija. Ako webshop već imate, prođite kroz kontrolni popis i ispravite ono što nedostaje. Ako ga tek planirate, uzmite ova pravila u obzir od prvog dana, pa webshop nećete morati naknadno popravljati.</p>
+<div class="post-cta">
+<h3>Treba li vašem webshopu provjera?</h3>
+<p>Izrađujemo webshopove po mjeri malih tvrtki i obrta: s gumbom za raskid, povezivanjem s programom za račune i automatskim cjenikom. Pišite nam na <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> ili nazovite <a href="tel:+385925010329">092 501 0329</a>.</p>
+<div class="btn-row">
+<a class="btn btn--ink" href="kontakt.html">Javite nam se <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn--white" href="izrada-webshopa-za-mali-posao.html">Vodič za izradu webshopa</a>
+</div>
+</div>
+<a class="post-related" href="izrada-webshopa-za-mali-posao.html">
+<small>Pročitajte i</small>
+<strong>Izrada webshopa za mali posao: od ideje do prve narudžbe →</strong>
+</a>
+<a class="post-related" href="eracun-pausalni-obrt-2027.html">
+<small>Pročitajte i</small>
+<strong>eRačun za paušalni obrt od 2027.: što se mijenja i što napraviti →</strong>
+</a>
+<div class="post-sources">
+<h2>Izvori</h2>
+<ul class="post-list">
+<li><a href="https://huzp.hr/gumb-za-jednostrani-raskid-ugovora/" rel="noopener" target="_blank">Hrvatska udruga za zaštitu potrošača: Gumb za jednostrani raskid ugovora</a></li>
+<li>Zakon o izmjenama i dopunama Zakona o zaštiti potrošača (NN 59/2026)</li>
+<li><a href="https://porezna-uprava.gov.hr/hr/fiskalizacija-racuna-u-krajnjoj-potrosnji-b2c-poslovanje/8033" rel="noopener" target="_blank">Porezna uprava: Fiskalizacija računa u krajnjoj potrošnji (B2C)</a></li>
+<li><a href="https://porezna-uprava.gov.hr/hr/izdavanje-i-primanje-eracuna-i-fiskalizacija-eracuna/8047" rel="noopener" target="_blank">Porezna uprava: Izdavanje i primanje eRačuna i fiskalizacija eRačuna</a></li>
+<li><a href="https://www.rrif.hr/novi_pravilnici_o_isticanju_baznih_cijena_i_objavi-2539-vijest/" rel="noopener" target="_blank">RRiF: Novi pravilnici o isticanju baznih cijena i objavi cjenika (NN 132/2026)</a></li>
+<li><a href="https://www.eccnet.eu/consumer-rights/what-are-my-consumer-rights/shopping-rights/online-shopping-rights" rel="noopener" target="_blank">ECC-Net: prava potrošača pri internetskoj kupnji</a></li>
+</ul>
+</div>
+</div>
+    <p class="post-back"><a class="btn btn--white" href="blog.html">← Svi članci</a></p>
+  </div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot__mark" aria-hidden="true"><div>
+    <span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span>
+  </div></div>
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="nav__logo" href="/" style="height:52px;border-radius:8px" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+      <nav aria-label="Podnožje">
+        <a href="usluge.html">Usluge</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="onama.html">O nama</a><a href="kontakt.html">Kontakt</a><a href="faq.html">Pitanja</a>
+        <a href="uvjeti.html">Uvjeti korištenja</a><a href="privatnost.html">Pravila privatnosti</a><a href="cjenik.xml">Cjenik (XML)</a><a href="cjenik.csv">Cjenik (CSV)</a>
+      </nav>
+      <span>© 2026 KreirAI. Sva prava pridržana.</span>
+    </div>
+    <div class="foot__contact">
+      <a class="fc fc--tel" href="tel:+385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>092 501 0329</a>
+      <a class="fc fc--wa" href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>WhatsApp</a>
+      <a class="fc fc--vb" href="viber://chat?number=%2B385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>Viber</a>
+    </div>
+    <div class="foot__soc">
+      <span class="foot__soc-l">Pratite nas:</span>
+      <a class="fs fs--ig" href="https://www.instagram.com/kreirai.hr/" target="_blank" rel="noopener" aria-label="KreirAI na Instagramu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+      <a class="fs fs--fb" href="https://www.facebook.com/profile.php?id=61595011559328" target="_blank" rel="noopener" aria-label="KreirAI na Facebooku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.2h-3V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.2H7.7v3.2h2.6V21z"/></svg><span>Facebook</span></a>
+      <a class="fs fs--tt" href="https://www.tiktok.com/@kreirai.hr" target="_blank" rel="noopener" aria-label="KreirAI na TikToku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.2 3c.3 2.3 1.7 3.8 4 4v3.1a7.3 7.3 0 0 1-4-1.2v6.3A5.8 5.8 0 1 1 10.4 9.4v3.2a2.7 2.7 0 1 0 2.7 2.6V3z"/></svg><span>TikTok</span></a>
+    </div>
+    <div class="foot__danger"><button type="button" class="dont" id="dontBtn">Nikako ne stiskajte ovo</button></div>
+    <div class="foot__legal">
+      <p><strong>KreirAI, obrt za računalno stvaralaštvo</strong>, vl. Tomislav Janković · Osijek, Hrvatska · <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> · <a href="tel:+385925010329">092 501 0329</a></p>
+      <p>Nismo u sustavu PDV-a — PDV nije obračunat temeljem čl. 90. st. 1. Zakona o PDV-u. Sve navedene cijene su konačne.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="hud" id="hud" role="region" aria-label="Igrica: bodovi">
+  <div class="hud__score"><small>BODOVI</small><b id="score">000000</b></div>
+  <button type="button" id="sndBtn" aria-pressed="false">🔈 Zvuk</button>
+  <button type="button" class="hud__ach" id="achBtn" aria-label="Otključana postignuća">🏆 <span id="achN">0</span></button>
+  <button type="button" class="hud__min" id="hudMin" aria-label="Sakrij traku s bodovima">–</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><small>Postignuće otključano</small><strong id="toastT">—</strong><em id="toastP">+0</em></div>
+<div class="msg" id="msg" role="status" aria-live="polite" aria-hidden="true">
+  <div class="msg__bar" id="msgBar"><span>1 nova poruka <em>(baci me)</em></span><button class="msg__x" type="button" id="msgX" aria-label="Zatvori poruku">×</button></div>
+  <div class="msg__body"><span class="msg__ico" aria-hidden="true">!</span><div><strong id="msgFrom">Od: vašeg telefona</strong><p id="msgTxt">„Zašto više ne zvonim?“</p></div></div>
+  <div class="msg__btns"><a href="kontakt.html" id="msgGo" data-snd="coin">Obratite se KreirAI-ju</a><button type="button" id="msgC">Zatvori</button></div>
+</div>
+<div id="cookieBanner" class="cookie" hidden role="dialog" aria-live="polite" aria-label="Obavijest o kolačićima">
+  <strong>Kolačić? 🍪</strong>
+  <p>Ova stranica koristi kolačiće/lokalnu pohranu nužnu za rad (npr. pamćenje bodova i postavki). Nastavkom korištenja pristajete na to. Više u <a href="privatnost.html">Pravilima privatnosti</a>.</p>
+  <button id="cookieAccept" type="button" class="btn btn--ink">Slažem se</button>
+</div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+<div class="boom" id="boom" role="alertdialog" aria-modal="true" aria-labelledby="boomT" hidden>
+  <button type="button" class="boom__fix" id="boomFix">↺ Popravi stranicu</button>
+  <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
+</div>
+
+<script src="arcade.js?v=28"></script>
+</body>
+</html>

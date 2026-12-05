@@ -12,7 +12,7 @@
     if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
     var p = location.pathname, n = p;
     if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
-    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice)\/?$/);
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike)\/?$/);
     if (m) n = '/' + m[1] + '.html';
     if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
   })();
@@ -56,7 +56,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="arcade.css?v=27">
+<link rel="stylesheet" href="arcade.css?v=28">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,6 +89,22 @@
         "@id": "https://kreirai.hr/#organization"
       },
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://kreirai.hr/pravila-za-webshop-2026.html#article",
+          "headline": "Webshop u 2026.: 5 pravila koja vaša trgovina mora ispuniti",
+          "url": "https://kreirai.hr/pravila-za-webshop-2026.html",
+          "datePublished": "2026-12-05",
+          "image": "https://kreirai.hr/blog-webshop26-thumb.jpg"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://kreirai.hr/google-search-console-za-obrtnike.html#article",
+          "headline": "Google Search Console za obrtnike: vidi li Google vašu stranicu?",
+          "url": "https://kreirai.hr/google-search-console-za-obrtnike.html",
+          "datePublished": "2026-12-05",
+          "image": "https://kreirai.hr/blog-gsc-thumb.jpg"
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://kreirai.hr/ai-pretrazivanje-za-obrtnike.html#article",
@@ -224,10 +240,28 @@
 <section class="sec sec--paper sec--grid" id="blog" data-ach="Otvorili ste blog">
   <div class="wrap">
     <div class="bgrid">
-    <a class="bcard rv" href="ai-pretrazivanje-za-obrtnike.html" style="--dl:0.0s">
-      <div class="bcard__img"><img src="blog-ai-thumb.jpg" alt="Google AI odgovor koji kao izvor navodi stranicu lokalnog obrta, uz maskotu Pikso" width="1200" height="675" loading="eager" decoding="async"></div>
+    <a class="bcard rv" href="pravila-za-webshop-2026.html" style="--dl:0.0s">
+      <div class="bcard__img"><img src="blog-webshop26-thumb.jpg" alt="Webshop s gumbom za raskid ugovora, fiskaliziranim računom i cjenikom u CSV-u, uz maskotu Pikso" width="1200" height="675" loading="eager" decoding="async"></div>
       <div class="bcard__body">
-        <div class="bcard__meta"><span class="tag">Novo</span><time datetime="2026-12-01">1. prosinca 2026. · 4 min čitanja</time></div>
+        <div class="bcard__meta"><span class="tag">Novo</span><time datetime="2026-12-05">5. prosinca 2026. · 5 min čitanja</time></div>
+        <h2>Webshop u 2026.: 5 pravila koja vaša trgovina mora ispuniti</h2>
+        <p>Gumb za raskid ugovora, fiskalizacija svih računa, eRačun, cjenik u CSV-u i bazna cijena. Što se u 2026. promijenilo za webshopove i kontrolni popis.</p>
+        <span class="pf__go">Pročitajte članak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="bcard rv" href="google-search-console-za-obrtnike.html" style="--dl:0.1s">
+      <div class="bcard__img"><img src="blog-gsc-thumb.jpg" alt="Graf klikova i prikaza iz Google Search Consolea s popisom upita i maskotom Pikso" width="1200" height="675" loading="lazy" decoding="async"></div>
+      <div class="bcard__body">
+        <div class="bcard__meta"><span class="tag">Vodič</span><time datetime="2026-12-05">5. prosinca 2026. · 4 min čitanja</time></div>
+        <h2>Google Search Console za obrtnike: vidi li Google vašu stranicu?</h2>
+        <p>Kako postaviti besplatni Google Search Console, koja tri izvještaja gledati, što znače najčešće poruke i mjesečna rutina od 10 minuta.</p>
+        <span class="pf__go">Pročitajte članak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="bcard rv" href="ai-pretrazivanje-za-obrtnike.html" style="--dl:0.0s">
+      <div class="bcard__img"><img src="blog-ai-thumb.jpg" alt="Google AI odgovor koji kao izvor navodi stranicu lokalnog obrta, uz maskotu Pikso" width="1200" height="675" loading="lazy" decoding="async"></div>
+      <div class="bcard__body">
+        <div class="bcard__meta"><span class="tag">Vodič</span><time datetime="2026-12-01">1. prosinca 2026. · 4 min čitanja</time></div>
         <h2>Kako se pojaviti u AI odgovorima na Googleu: vodič za obrtnike</h2>
         <p>AI Overviews i AI Mode ne traže tajne trikove. 7 koraka kojima obrtnik povećava šanse da ga Google navede kao izvor u AI odgovoru.</p>
         <span class="pf__go">Pročitajte članak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -384,6 +418,6 @@
   <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
 </div>
 
-<script src="arcade.js?v=27"></script>
+<script src="arcade.js?v=28"></script>
 </body>
 </html>
