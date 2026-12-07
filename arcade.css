@@ -1018,3 +1018,28 @@ a.kcard:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--coral)}
 .game__bar i{display:block;height:100%;background:var(--lemon);animation:gbar 1.5s linear forwards}
 .game__bar--slow i{animation-duration:1.7s}
 @keyframes gbar{from{width:0}to{width:100%}}
+/* ---------- lokalna stranica: Osijek */
+.os-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;position:relative;z-index:2}
+.os-pik{position:absolute;right:6%;bottom:26px;width:190px;z-index:1}
+.os-pik .pikso__svg{display:block;width:100%;height:auto;image-rendering:pixelated;filter:drop-shadow(6px 6px 0 rgba(11,11,16,.35))}
+.os-pik .pikso__happy{opacity:0}
+.os-pik__say{position:absolute;right:88%;top:-4px;white-space:nowrap;font-family:var(--px);font-size:1.3rem;background:#fff;color:var(--ink);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:5px 12px 3px;animation:osSay 4s ease-in-out infinite}
+.os-pik__say::after{content:"";position:absolute;right:-12px;bottom:8px;border:7px solid transparent;border-left-color:var(--ink)}
+@keyframes osSay{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.os-work{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;align-items:start;margin-top:10px}
+.os-rev{background:#fff;border:var(--bd);border-radius:18px;box-shadow:var(--sh-l);padding:28px 28px 30px;margin:0;transform:rotate(1.2deg)}
+.os-rev__stars{color:#E8A800;font-size:1.8rem;letter-spacing:4px}
+.os-rev blockquote{margin:12px 0 0;font-weight:900;font-stretch:80%;font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.05;text-transform:uppercase}
+.os-rev figcaption{margin-top:16px;font-weight:800}
+.os-rev figcaption span{font-weight:600;color:#6a6a78}
+.os-rev .btn{margin-top:20px}
+.os-rev__more{display:inline-block;margin:14px 0 0 4px;font-weight:800;color:var(--ink)}
+.towns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.towns span{background:#fff;color:var(--ink);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:9px 16px 8px;font-weight:900;font-stretch:82%;text-transform:uppercase;font-size:1.1rem;transition:transform .15s}
+.towns span:first-child{background:var(--lemon)}
+.towns span:hover{transform:translateY(-3px) rotate(-2deg)}
+.towns .towns__all{background:var(--coral)}
+.svc .tile h3{font-weight:900;font-stretch:78%;text-transform:uppercase;font-size:1.65rem;line-height:.95}
+@media (max-width:1060px){.os-work{grid-template-columns:1fr}.os-rev{transform:none}.os-pik{width:130px;right:4%;bottom:18px}}
+@media (max-width:760px){.os-pik{position:relative;right:auto;bottom:auto;width:120px;margin:28px 0 -10px auto;display:block}.os-pik__say{font-size:1.05rem}}
+@media (prefers-reduced-motion:reduce){.os-pik__say{animation:none}}

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<script>
+  // SEO: jedna adresa po stranici. GitHub Pages ne zna raditi 301
+  // preusmjeravanja, pa svaku "drugu" adresu iste stranice odmah
+  // prebacujemo na službenu (ista kao <link rel="canonical">):
+  // www.kreirai.hr → kreirai.hr, /index.html → /, /portfolio → /portfolio.html
+  (function () {
+    var h = location.hostname;
+    if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
+    var p = location.pathname, n = p;
+    if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike|izrada-web-stranica-osijek)\/?$/);
+    if (m) n = '/' + m[1] + '.html';
+    if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
+  })();
+</script>
+<script>
+  // Spriječi preglednik da pri osvježavanju (refresh) stranice vrati
+  // korisnika na mjesto gdje je zadnje skrolao — stranica uvijek kreće
+  // od vrha. Mora se postaviti što prije, prije nego preglednik stigne
+  // primijeniti svoje zadano ponašanje vraćanja scroll pozicije.
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://d8j0ntlcm91z4.cloudfront.net; media-src 'self' https://d8j0ntlcm91z4.cloudfront.net; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Izrada web stranica Osijek – za obrte i male tvrtke | KreirAI</title>
+<meta name="description" content="Izrada web stranica u Osijeku za obrte i male tvrtke. Gotovo za 10 dana, s hostingom, održavanjem i lokalnim SEO-om. 990 € jednokratno ili 90 €/mj.">
+<link rel="canonical" href="https://kreirai.hr/izrada-web-stranica-osijek.html">
+
+<!-- Social share preview (link thumbnail) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:url" content="https://kreirai.hr/izrada-web-stranica-osijek.html">
+<meta property="og:site_name" content="KreirAI">
+<meta property="og:title" content="Izrada web stranica Osijek – za obrte i male tvrtke | KreirAI">
+<meta property="og:description" content="Izrada web stranica u Osijeku za obrte i male tvrtke. Gotovo za 10 dana, s hostingom, održavanjem i lokalnim SEO-om. 990 € jednokratno ili 90 €/mj.">
+<meta property="og:image" content="https://kreirai.hr/og-kreirai.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KreirAI logo, mobitel koji zvoni s pozivom novog klijenta, gotovo za 10 dana, web stranice od 90 € mjesečno">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Izrada web stranica Osijek – za obrte i male tvrtke | KreirAI">
+<meta name="twitter:description" content="Izrada web stranica u Osijeku za obrte i male tvrtke. Gotovo za 10 dana, s hostingom, održavanjem i lokalnim SEO-om. 990 € jednokratno ili 90 €/mj.">
+<meta name="twitter:image" content="https://kreirai.hr/og-kreirai.jpg">
+
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-180.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arcade.css?v=29">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://kreirai.hr/izrada-web-stranica-osijek.html#webpage",
+      "url": "https://kreirai.hr/izrada-web-stranica-osijek.html",
+      "name": "Izrada web stranica Osijek – za obrte i male tvrtke | KreirAI",
+      "description": "Izrada web stranica u Osijeku za obrte i male tvrtke. Gotovo za 10 dana, s hostingom, održavanjem i lokalnim SEO-om. 990 € jednokratno ili 90 €/mj.",
+      "inLanguage": "hr",
+      "isPartOf": {
+        "@id": "https://kreirai.hr/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://kreirai.hr/izrada-web-stranica-osijek.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kreirai.hr/izrada-web-stranica-osijek.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Početna",
+          "item": "https://kreirai.hr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Izrada web stranica Osijek",
+          "item": "https://kreirai.hr/izrada-web-stranica-osijek.html"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://kreirai.hr/izrada-web-stranica-osijek.html#service",
+      "name": "Izrada web stranica Osijek",
+      "serviceType": "Izrada web stranica",
+      "description": "Izrada web stranica u Osijeku za obrte i male tvrtke. Gotovo za 10 dana, s hostingom, održavanjem i lokalnim SEO-om. 990 € jednokratno ili 90 €/mj.",
+      "provider": {
+        "@id": "https://kreirai.hr/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Osijek"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Osječko-baranjska županija"
+        },
+        {
+          "@type": "Country",
+          "name": "Hrvatska"
+        }
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Web stranica – jednokratno",
+          "price": "990",
+          "priceCurrency": "EUR"
+        },
+        {
+          "@type": "Offer",
+          "name": "Standardni paket – mjesečno",
+          "price": "90",
+          "priceCurrency": "EUR"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kreirai.hr/izrada-web-stranica-osijek.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Gdje se nalazite?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KreirAI je iz Osijeka. Radimo s obrtima i malim tvrtkama iz Osijeka, Slavonije i Baranje, ali i iz cijele Hrvatske, jer se većina posla može odraditi online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Možemo li se naći uživo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Možemo. Ako ste iz Osijeka ili okolice, prvi razgovor po dogovoru možemo održati uživo. Ako vam je jednostavnije, sve se može dogovoriti i telefonom, WhatsAppom ili videopozivom."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Koliko košta izrada web stranice u Osijeku?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Web stranica je 990 € jednokratno ili 90 € mjesečno u Standardnom paketu, koji uključuje hosting, neograničene izmjene sadržaja, SEO i podršku. Webshop se nudi po individualnoj ponudi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Koliko traje izrada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Web stranica je u pravilu gotova za 10 dana od trenutka kad imamo potrebne materijale: podatke obrta, fotografije i tekst o uslugama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoće li me kupci iz Osijeka pronaći na Googleu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Svaku stranicu gradimo s osnovnim lokalnim SEO-om: jasni tekstovi o uslugama i lokaciji, brzo učitavanje, strukturirani podaci i povezivanje s Google profilom tvrtke. Nitko vam pošteno ne može jamčiti prvo mjesto, ali dobra osnova je preduvjet da do njega dođete."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Radite li i webshopove?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Radimo. Webshop izrađujemo po mjeri vašeg posla, uključujući plaćanje, dostavu i povezivanje s programom za fiskalizirane račune."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="no-js">
+<a class="sr-only" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="nav" id="top">
+  <a class="nav__logo" href="/" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+  <nav class="nav__links" aria-label="Glavni izbornik">
+    <a href="/">Početna</a>
+    <a href="usluge.html">Usluge</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="blog.html">Blog</a>
+    <a href="onama.html">O nama</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="faq.html">Pitanja</a>
+  </nav>
+  <span class="nav__spacer"></span>
+  <a class="nav__cta" href="kontakt.html" data-snd="coin">Zatražite <span>ponudu</span></a>
+  <button class="nav__burger" id="burger" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobilni izbornik">
+  <a href="/">Početna</a>
+  <a href="usluge.html">Usluge</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="blog.html">Blog</a>
+  <a href="onama.html">O nama</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="faq.html">Pitanja</a>
+  <a class="btn btn--lemon" href="kontakt.html">Zatražite ponudu</a>
+  <div class="menu__contact"><a href="tel:+385925010329">Nazovite: 092 501 0329</a><a href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B385925010329">Viber</a></div>
+</nav>
+
+<main id="sadrzaj">
+<section class="phero phero--coral">
+  <div class="wrap">
+    <span class="lbl rv"><i></i>Osijek</span>
+    <h1 class="display rv" style="--dl:.08s">Izrada web stranica <span class="y">Osijek.</span></h1>
+    <p class="lead rv" style="--dl:.2s">Web stranice za obrte i male tvrtke iz Osijeka, Slavonije i Baranje. Gotove za 10 dana, s hostingom, održavanjem i lokalnim SEO-om.</p>
+  </div>
+  <div class="wrap">
+<div class="os-cta rv" style="--dl:.25s">
+  <a class="btn btn--lemon" href="kontakt.html" data-snd="coin">Zatražite ponudu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a class="btn btn--white" href="tel:+385925010329">Nazovite: 092 501 0329</a>
+  <a class="btn btn--white" href="https://wa.me/385925010329?text=Pozdrav%21%20Iz%20Osijeka%20sam%2C%20zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+  </div>
+  <div class="os-pik" aria-hidden="true"><span class="os-pik__say">Pozdrav iz Osijeka!</span><svg class="pikso__svg" viewBox="0 0 56 51" shape-rendering="crispEdges" aria-hidden="true"><g class="pikso__body"><rect x="23" y="0" width="10" height="1" fill="#0B0B10"/><rect x="22" y="1" width="1" height="10" fill="#0B0B10"/><rect x="23" y="1" width="10" height="1" fill="#FFFFFF"/><rect x="33" y="1" width="1" height="10" fill="#0B0B10"/><rect x="23" y="2" width="1" height="8" fill="#FFFFFF"/><rect x="24" y="2" width="8" height="8" fill="#0B0B10"/><rect x="32" y="2" width="1" height="8" fill="#FFFFFF"/><rect x="23" y="10" width="3" height="1" fill="#FFFFFF"/><rect x="26" y="10" width="4" height="4" fill="#0B0B10"/><rect x="30" y="10" width="3" height="1" fill="#FFFFFF"/><rect x="23" y="11" width="2" height="1" fill="#0B0B10"/><rect x="25" y="11" width="1" height="2" fill="#FFFFFF"/><rect x="30" y="11" width="1" height="2" fill="#FFFFFF"/><rect x="31" y="11" width="2" height="1" fill="#0B0B10"/><rect x="9" y="12" width="16" height="1" fill="#0B0B10"/><rect x="31" y="12" width="16" height="1" fill="#0B0B10"/><rect x="8" y="13" width="1" height="1" fill="#0B0B10"/><rect x="9" y="13" width="17" height="1" fill="#FFFFFF"/><rect x="30" y="13" width="17" height="1" fill="#FFFFFF"/><rect x="47" y="13" width="1" height="1" fill="#0B0B10"/><rect x="7" y="14" width="2" height="1" fill="#0B0B10"/><rect x="9" y="14" width="1" height="1" fill="#FFFFFF"/><rect x="10" y="14" width="36" height="2" fill="#0B0B10"/><rect x="46" y="14" width="1" height="1" fill="#FFFFFF"/><rect x="47" y="14" width="2" height="1" fill="#0B0B10"/><rect x="6" y="15" width="1" height="9" fill="#0B0B10"/><rect x="7" y="15" width="3" height="1" fill="#FFFFFF"/><rect x="46" y="15" width="3" height="1" fill="#FFFFFF"/><rect x="49" y="15" width="1" height="9" fill="#0B0B10"/><rect x="7" y="16" width="1" height="9" fill="#FFFFFF"/><rect x="8" y="16" width="2" height="10" fill="#0B0B10"/><rect x="10" y="16" width="34" height="2" fill="#FF8E78"/><rect x="44" y="16" width="2" height="2" fill="#FF6F59"/><rect x="46" y="16" width="2" height="10" fill="#0B0B10"/><rect x="48" y="16" width="1" height="9" fill="#FFFFFF"/><rect x="10" y="18" width="2" height="22" fill="#FF8E78"/><rect x="12" y="18" width="32" height="2" fill="#FF6F59"/><rect x="44" y="18" width="2" height="22" fill="#D9432E"/><rect x="12" y="20" width="2" height="18" fill="#FF6F59"/><rect x="14" y="20" width="28" height="2" fill="#0B0B10"/><rect x="42" y="20" width="2" height="18" fill="#FF6F59"/><rect x="14" y="22" width="2" height="14" fill="#0B0B10"/><rect x="16" y="22" width="4" height="2" fill="#3A3A4D"/><rect x="20" y="22" width="20" height="2" fill="#1B1B27"/><rect x="40" y="22" width="2" height="14" fill="#0B0B10"/><rect x="1" y="24" width="6" height="1" fill="#0B0B10"/><rect x="16" y="24" width="24" height="12" fill="#1B1B27"/><rect x="49" y="24" width="6" height="1" fill="#0B0B10"/><rect x="0" y="25" width="1" height="12" fill="#0B0B10"/><rect x="1" y="25" width="7" height="1" fill="#FFFFFF"/><rect x="48" y="25" width="7" height="1" fill="#FFFFFF"/><rect x="55" y="25" width="1" height="12" fill="#0B0B10"/><rect x="1" y="26" width="1" height="10" fill="#FFFFFF"/><rect x="2" y="26" width="2" height="10" fill="#0B0B10"/><rect x="4" y="26" width="2" height="8" fill="#FF6F59"/><rect x="6" y="26" width="4" height="10" fill="#0B0B10"/><rect x="46" y="26" width="4" height="10" fill="#0B0B10"/><rect x="50" y="26" width="2" height="8" fill="#FF6F59"/><rect x="52" y="26" width="2" height="10" fill="#0B0B10"/><rect x="54" y="26" width="1" height="10" fill="#FFFFFF"/><rect x="4" y="34" width="2" height="2" fill="#FFFFFF"/><rect x="50" y="34" width="2" height="2" fill="#FFFFFF"/><rect x="1" y="36" width="7" height="1" fill="#FFFFFF"/><rect x="8" y="36" width="2" height="6" fill="#0B0B10"/><rect x="14" y="36" width="28" height="2" fill="#0B0B10"/><rect x="46" y="36" width="2" height="6" fill="#0B0B10"/><rect x="48" y="36" width="7" height="1" fill="#FFFFFF"/><rect x="1" y="37" width="6" height="1" fill="#0B0B10"/><rect x="7" y="37" width="1" height="5" fill="#FFFFFF"/><rect x="48" y="37" width="1" height="5" fill="#FFFFFF"/><rect x="49" y="37" width="6" height="1" fill="#0B0B10"/><rect x="6" y="38" width="1" height="5" fill="#0B0B10"/><rect x="12" y="38" width="4" height="2" fill="#FF6F59"/><rect x="16" y="38" width="2" height="2" fill="#D9432E"/><rect x="18" y="38" width="2" height="2" fill="#FF6F59"/><rect x="20" y="38" width="2" height="2" fill="#D9432E"/><rect x="22" y="38" width="2" height="2" fill="#FF6F59"/><rect x="24" y="38" width="2" height="2" fill="#D9432E"/><rect x="26" y="38" width="8" height="2" fill="#FF6F59"/><rect x="34" y="38" width="4" height="2" fill="#FFE14A"/><rect x="38" y="38" width="6" height="2" fill="#FF6F59"/><rect x="49" y="38" width="1" height="5" fill="#0B0B10"/><rect x="10" y="40" width="2" height="2" fill="#FF6F59"/><rect x="12" y="40" width="34" height="2" fill="#D9432E"/><rect x="7" y="42" width="3" height="1" fill="#FFFFFF"/><rect x="10" y="42" width="36" height="2" fill="#0B0B10"/><rect x="46" y="42" width="3" height="1" fill="#FFFFFF"/><rect x="7" y="43" width="2" height="1" fill="#0B0B10"/><rect x="9" y="43" width="1" height="1" fill="#FFFFFF"/><rect x="46" y="43" width="1" height="1" fill="#FFFFFF"/><rect x="47" y="43" width="2" height="1" fill="#0B0B10"/><rect x="8" y="44" width="1" height="1" fill="#0B0B10"/><rect x="9" y="44" width="9" height="1" fill="#FFFFFF"/><rect x="18" y="44" width="2" height="4" fill="#0B0B10"/><rect x="20" y="44" width="2" height="4" fill="#D9432E"/><rect x="22" y="44" width="2" height="4" fill="#0B0B10"/><rect x="24" y="44" width="8" height="1" fill="#FFFFFF"/><rect x="32" y="44" width="2" height="4" fill="#0B0B10"/><rect x="34" y="44" width="2" height="4" fill="#D9432E"/><rect x="36" y="44" width="2" height="4" fill="#0B0B10"/><rect x="38" y="44" width="9" height="1" fill="#FFFFFF"/><rect x="47" y="44" width="1" height="1" fill="#0B0B10"/><rect x="9" y="45" width="8" height="1" fill="#0B0B10"/><rect x="17" y="45" width="1" height="2" fill="#FFFFFF"/><rect x="24" y="45" width="1" height="2" fill="#FFFFFF"/><rect x="25" y="45" width="6" height="1" fill="#0B0B10"/><rect x="31" y="45" width="1" height="2" fill="#FFFFFF"/><rect x="38" y="45" width="1" height="2" fill="#FFFFFF"/><rect x="39" y="45" width="8" height="1" fill="#0B0B10"/><rect x="15" y="46" width="2" height="1" fill="#0B0B10"/><rect x="25" y="46" width="2" height="1" fill="#0B0B10"/><rect x="29" y="46" width="2" height="1" fill="#0B0B10"/><rect x="39" y="46" width="2" height="1" fill="#0B0B10"/><rect x="14" y="47" width="1" height="3" fill="#0B0B10"/><rect x="15" y="47" width="3" height="1" fill="#FFFFFF"/><rect x="24" y="47" width="3" height="1" fill="#FFFFFF"/><rect x="27" y="47" width="2" height="3" fill="#0B0B10"/><rect x="29" y="47" width="3" height="1" fill="#FFFFFF"/><rect x="38" y="47" width="3" height="1" fill="#FFFFFF"/><rect x="41" y="47" width="1" height="3" fill="#0B0B10"/><rect x="15" y="48" width="1" height="1" fill="#FFFFFF"/><rect x="16" y="48" width="10" height="1" fill="#0B0B10"/><rect x="26" y="48" width="1" height="1" fill="#FFFFFF"/><rect x="29" y="48" width="1" height="1" fill="#FFFFFF"/><rect x="30" y="48" width="10" height="1" fill="#0B0B10"/><rect x="40" y="48" width="1" height="1" fill="#FFFFFF"/><rect x="15" y="49" width="12" height="1" fill="#FFFFFF"/><rect x="29" y="49" width="12" height="1" fill="#FFFFFF"/><rect x="15" y="50" width="12" height="1" fill="#0B0B10"/><rect x="29" y="50" width="12" height="1" fill="#0B0B10"/><g class="pikso__bulb"><rect x="26" y="4" width="4" height="4" fill="#FFE14A"/></g><g class="pikso__face"><rect x="18" y="30" width="2" height="2" fill="#FF4FA3"/><rect x="24" y="30" width="2" height="2" fill="#FFE14A"/><rect x="30" y="30" width="2" height="2" fill="#FFE14A"/><rect x="36" y="30" width="2" height="2" fill="#FF4FA3"/><rect x="26" y="32" width="4" height="2" fill="#FFE14A"/><g class="pikso__eyes"><rect x="20" y="24" width="2" height="2" fill="#FFE14A"/><rect x="22" y="24" width="2" height="2" fill="#FFFFFF"/><rect x="32" y="24" width="2" height="2" fill="#FFE14A"/><rect x="34" y="24" width="2" height="2" fill="#FFFFFF"/><rect x="20" y="26" width="4" height="2" fill="#FFE14A"/><rect x="32" y="26" width="4" height="2" fill="#FFE14A"/></g><g class="pikso__happy"><rect x="21" y="24" width="2" height="2" fill="#FFE14A"/><rect x="33" y="24" width="2" height="2" fill="#FFE14A"/><rect x="19" y="26" width="2" height="2" fill="#FFE14A"/><rect x="23" y="26" width="2" height="2" fill="#FFE14A"/><rect x="31" y="26" width="2" height="2" fill="#FFE14A"/><rect x="35" y="26" width="2" height="2" fill="#FFE14A"/></g></g></g></svg></div>
+</section>
+<div class="tape-line " aria-hidden="true"><div class="tape__track"><span>Osijek</span><span>Slavonija i Baranja</span><span>Online za 10 dana</span><span>Lokalni SEO</span><span>Odgovor isti dan</span><span>Bez agencijske birokracije</span><span>Osijek</span><span>Slavonija i Baranja</span><span>Online za 10 dana</span><span>Lokalni SEO</span><span>Odgovor isti dan</span><span>Bez agencijske birokracije</span></div></div>
+<section class="sec sec--lemon sec--grid" id="zasto-osijek" data-ach="Pronašli ste nas u Osijeku">
+  <div class="wrap">
+    <div class="sec__head"><span class="lbl rv"><i></i>Zašto lokalni izvođač</span><h2 class="h2 rv">Iz Osijeka, <span class="hl">za vaš posao.</span></h2>
+      <p class="lead rv" style="margin-top:18px;max-width:760px">KreirAI je studio iz Osijeka koji izrađuje web stranice, webshopove i aplikacije za obrte i male tvrtke. Spajamo brzinu alata umjetne inteligencije i ljudsku reviziju, pa stranicu dobivate brzo, ali bez žrtvovanja kvalitete.</p></div>
+    <div class="svc">
+      <article class="tile  rv" style="--dl:0.00s">
+        <div class="tile__top"><span class="px">OS1</span></div>
+        <div class="tile__body"><span class="tile__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><h3>Tu smo, u Osijeku</h3><p>Ne razgovarate s agencijom iz drugog grada ni s anonimnim call centrom. Iz Osijeka smo, poznajemo lokalno tržište, a prvi razgovor po dogovoru može biti i uživo.</p></div></div>
+      </article>
+      <article class="tile tile--lemon rv" style="--dl:0.08s">
+        <div class="tile__top"><span class="px">OS2</span></div>
+        <div class="tile__body"><span class="tile__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></span>
+          <div><h3>Pronađeni u Osijeku</h3><p>Kad netko traži vašu uslugu „u Osijeku“ ili „u blizini“, stranica i Google profil tvrtke trebaju raditi zajedno. Lokalni SEO dio je svake stranice koju izrađujemo.</p></div></div>
+      </article>
+      <article class="tile tile--ultra rv" style="--dl:0.16s">
+        <div class="tile__top"><span class="px">OS3</span></div>
+        <div class="tile__body"><span class="tile__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>
+          <div><h3>Odgovor isti dan</h3><p>Trebate promijeniti cijenu, radno vrijeme ili fotografiju? Javite se i izmjenu radimo isti dan, bez tiketa i čekanja.</p></div></div>
+      </article>
+      <article class="tile tile--mint rv" style="--dl:0.24s">
+        <div class="tile__top"><span class="px">OS4</span></div>
+        <div class="tile__body"><span class="tile__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+          <div><h3>Online za 10 dana</h3><p>Ne mjeseci, nego dani. Čim imamo podatke obrta, fotografije i tekst o uslugama, vaša stranica je online za otprilike deset dana.</p></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="sec sec--paper sec--grid" id="rad">
+  <div class="wrap">
+    <div class="sec__head"><span class="lbl rv"><i></i>Odabrani rad</span><h2 class="h2 rv">Stranica koja <span class="hl">priča priču.</span></h2></div>
+    <div class="os-work">
+      <a class="pf rv" href="https://tinostrosic.com" target="_blank" rel="noopener">
+        <div class="pf__bar"><span class="pf__url">▶ tinostrosic.com</span></div>
+        <div class="pf__img"><img src="assets/portfolio/tinostrosic-thumb.jpg" alt="tinostrosic.com — portfolio direktora fotografije Tina Ostrošića" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="pf__body"><span class="px">Klijent</span><h3>Tin Ostrošić</h3><p>Portfolio direktora fotografije, osmišljen kao autobiografija: radovi, priča i kontakt na jednom mjestu.</p>
+          <div class="chips"><span>Web</span><span>Portfolio</span></div>
+          <span class="pf__go">Pogledaj stranicu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </a>
+      <figure class="os-rev rv" style="--dl:.12s">
+        <div class="os-rev__stars" aria-label="5 od 5 zvjezdica">★★★★★</div>
+        <blockquote>„Super komunikacija, vrlo fleksibilni za sve korekcije i nove ideje… Preporuka apsolutna.”</blockquote>
+        <figcaption>Tin Ostrošić <span>· Google recenzija</span></figcaption>
+        <a class="btn btn--ink" href="https://www.google.com/maps?cid=9429391216034258674" target="_blank" rel="noopener">Sve recenzije na Googleu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="os-rev__more" href="portfolio.html">Pogledajte portfolio →</a>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="sec sec--ink sec--grid" id="koraci-osijek">
+  <div class="wrap">
+    <div class="sec__head"><span class="lbl rv" style="background:var(--lemon);color:var(--ink)"><i></i>Kako radimo</span><h2 class="h2 rv" style="color:#fff">Četiri koraka <span class="hl">do gotovog.</span></h2></div>
+    <ol class="lvl">
+      <li class="rv" style="--dl:0.0s"><span class="lvl__coin" aria-hidden="true"></span><span class="lvl__n"><b>1</b>Korak</span><h3>Razgovor</h3><p>Upoznamo vaš posao i kupce: uživo u Osijeku, telefonom ili online.</p></li>
+      <li class="rv" style="--dl:0.1s"><span class="lvl__coin" aria-hidden="true"></span><span class="lvl__n"><b>2</b>Korak</span><h3>Izrada</h3><p>Dizajn i tekstovi po mjeri vašeg obrta, s lokalnim SEO-om od prvog dana.</p></li>
+      <li class="rv" style="--dl:0.2s"><span class="lvl__coin" aria-hidden="true"></span><span class="lvl__n"><b>3</b>Korak</span><h3>Dorada</h3><p>Prolazimo stranicu zajedno i ispravljamo sve što želite promijeniti.</p></li>
+      <li class="rv" style="--dl:0.3s"><span class="lvl__coin" aria-hidden="true"></span><span class="lvl__n"><b>4</b>Korak</span><h3>Isporuka</h3><p>Stranica ide online, povezujemo je s Google profilom i Search Consoleom.</p></li>
+    </ol>
+  </div>
+</section>
+<div class="hazard-bar" aria-hidden="true"></div>
+<section class="sec sec--lemon sec--grid" id="cjenik" data-ach="Pronašli ste cjenik">
+  <div class="wrap">
+    <div class="sec__head"><span class="lbl rv"><i></i>Cjenik</span><h2 class="h2 rv">Iste cijene <span class="hl">za cijelu Hrvatsku.</span></h2></div>
+    <div class="cjenik-web">
+<div class="shelf-lbl rv"><h3>Web stranice</h3></div>
+<div class="tags tags--2">
+<div class="ptag rv" style="--d:-1s">
+<span class="ptag__name">Jednokratno</span>
+<div class="ptag__price">990 €</div>
+<div class="ptag__per">Jednokratno plaćanje</div>
+<ul>
+<li><span>Dizajn i uređivanje</span></li>
+<li><span>Vlasnik ste koda</span></li>
+<li><span>SEO optimizacija</span></li>
+</ul>
+<a class="btn btn--lemon" data-snd="coin" href="kontakt.html">Započnimo</a>
+</div>
+<span aria-label="ili" class="or or--tags">ILI</span>
+<div class="ptag ptag--hot rv" style="--d:-3s;--dl:.1s">
+<span aria-hidden="true" class="ptag__burst">Popu-<br/>larno</span>
+<span class="ptag__name">Standardna</span>
+<div class="ptag__price">90 €</div>
+<div class="ptag__per">Mjesečno</div>
+<ul>
+<li><span>Dizajn i uređivanje</span></li>
+<li><span>Hosting</span></li>
+<li><span>Neograničene izmjene sadržaja<small>tekst, fotografije, cijene i kontakti — bez dodatne naplate</small></span></li>
+<li><span>SEO optimizacija</span></li>
+<li><span>Podrška s odgovorom isti dan<small>za sve upite, izmjene i tehničke probleme</small></span></li>
+<li><span><b class="bonus">Bonus</b>5 NFC kartica za Google recenzije<small>kupac prisloni mobitel i odmah ostavlja recenziju — mogu voditi i na Instagram, web ili kontakt</small></span></li>
+</ul>
+<a class="btn btn--coral" data-snd="coin" href="kontakt.html">Zakažite konzultacije</a>
+</div>
+</div>
+<div class="shelf-lbl rv" style="margin-top:90px"><h3>Webshop</h3></div>
+<div class="tags tags--1">
+<div class="ptag ptag--plain rv" style="--d:-5s;--dl:.2s">
+<span class="ptag__name">Prilagođeno</span>
+<div class="ptag__price">Individualno</div>
+<div class="ptag__per">Ponuda skrojena za vas</div>
+<ul>
+<li><span>Webshop i online trgovina</span></li>
+<li><span>Funkcionalnosti po mjeri vašeg posla</span></li>
+</ul>
+<a class="btn btn--white" data-snd="coin" href="kontakt.html">Kontaktirajte nas</a>
+</div>
+</div>
+</div>
+  </div>
+</section>
+<section class="sec sec--ultra sec--grid" id="podrucje">
+  <div class="wrap">
+    <div class="sec__head"><span class="lbl rv" style="background:var(--lemon);color:var(--ink)"><i></i>Područje rada</span><h2 class="h2 rv" style="color:#fff">Osijek, Slavonija <span style="color:var(--lemon)">i Baranja.</span></h2>
+      <p class="lead rv" style="margin-top:18px;max-width:760px;color:#fff">Najviše radimo s obrtima i tvrtkama iz Osijeka i okolice, ali jednako tako i s klijentima iz cijele Hrvatske. Većina posla odrađuje se online, pa udaljenost nije prepreka.</p></div>
+    <div class="towns rv"><span>Osijek</span><span>Vinkovci</span><span>Đakovo</span><span>Našice</span><span>Valpovo</span><span>Beli Manastir</span><span>Vukovar</span><span>Slavonski Brod</span><span>Belišće</span><span>Donji Miholjac</span><span>Čepin</span><span>Bizovac</span><span class="towns__all">+ cijela Hrvatska</span></div>
+  </div>
+</section>
+<section class="sec sec--paper sec--grid" id="pitanja-osijek" data-ach="Pročitali ste pitanja">
+  <div class="wrap">
+    <div class="sec__head"><span class="lbl rv"><i></i>Pitanja</span><h2 class="h2 rv">Česta pitanja <span class="hl">iz Osijeka.</span></h2></div>
+    <div class="faq">
+    <details class="rv" style="--dl:0.00s" open>
+      <summary><span class="q">Q1</span><h3>Gdje se nalazite?</h3><span class="pl" aria-hidden="true">+</span></summary>
+      <div class="a"><p>KreirAI je iz Osijeka. Radimo s obrtima i malim tvrtkama iz Osijeka, Slavonije i Baranje, ali i iz cijele Hrvatske, jer se većina posla može odraditi online.</p></div>
+    </details>
+    <details class="rv" style="--dl:0.06s">
+      <summary><span class="q">Q2</span><h3>Možemo li se naći uživo?</h3><span class="pl" aria-hidden="true">+</span></summary>
+      <div class="a"><p>Možemo. Ako ste iz Osijeka ili okolice, prvi razgovor po dogovoru možemo održati uživo. Ako vam je jednostavnije, sve se može dogovoriti i telefonom, WhatsAppom ili videopozivom.</p></div>
+    </details>
+    <details class="rv" style="--dl:0.12s">
+      <summary><span class="q">Q3</span><h3>Koliko košta izrada web stranice u Osijeku?</h3><span class="pl" aria-hidden="true">+</span></summary>
+      <div class="a"><p>Web stranica je 990 € jednokratno ili 90 € mjesečno u Standardnom paketu, koji uključuje hosting, neograničene izmjene sadržaja, SEO i podršku. Webshop se nudi po individualnoj ponudi.</p></div>
+    </details>
+    <details class="rv" style="--dl:0.18s">
+      <summary><span class="q">Q4</span><h3>Koliko traje izrada?</h3><span class="pl" aria-hidden="true">+</span></summary>
+      <div class="a"><p>Web stranica je u pravilu gotova za 10 dana od trenutka kad imamo potrebne materijale: podatke obrta, fotografije i tekst o uslugama.</p></div>
+    </details>
+    <details class="rv" style="--dl:0.24s">
+      <summary><span class="q">Q5</span><h3>Hoće li me kupci iz Osijeka pronaći na Googleu?</h3><span class="pl" aria-hidden="true">+</span></summary>
+      <div class="a"><p>Svaku stranicu gradimo s osnovnim lokalnim SEO-om: jasni tekstovi o uslugama i lokaciji, brzo učitavanje, strukturirani podaci i povezivanje s Google profilom tvrtke. Nitko vam pošteno ne može jamčiti prvo mjesto, ali dobra osnova je preduvjet da do njega dođete.</p></div>
+    </details>
+    <details class="rv" style="--dl:0.30s">
+      <summary><span class="q">Q6</span><h3>Radite li i webshopove?</h3><span class="pl" aria-hidden="true">+</span></summary>
+      <div class="a"><p>Radimo. Webshop izrađujemo po mjeri vašeg posla, uključujući plaćanje, dostavu i povezivanje s programom za fiskalizirane račune.</p></div>
+    </details>
+    </div>
+    <p class="rv" style="margin-top:28px;font-weight:600">Prije prvog razgovora pogledajte i <a href="sto-pripremiti-prije-izrade-web-stranice.html">što pripremiti prije izrade web stranice</a> te <a href="koliko-kosta-web-stranica-za-obrt.html">koliko košta web stranica za obrt</a>.</p>
+  </div>
+</section>
+<section class="end sec--grid" aria-label="Zatražite ponudu">
+  <div class="wrap">
+    <h2 class="h2 rv">Iz Osijeka ste?<br><span>Krenimo.</span></h2>
+    <p class="rv" style="--dl:.1s">Recite nam na čemu radite. Javljamo se s prijedlogom i okvirnom ponudom, bez obveze.</p>
+    <div class="hero__cta rv" style="--dl:.18s">
+      <a class="btn btn--lemon" href="kontakt.html" data-snd="coin">Zatražite ponudu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--white" href="tel:+385925010329">092 501 0329</a>
+    </div>
+    <span class="coin" aria-hidden="true">▶ PRITISNITE START</span>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__mark" aria-hidden="true"><div>
+    <span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span>
+  </div></div>
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="nav__logo" href="/" style="height:52px;border-radius:8px" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+      <nav aria-label="Podnožje">
+        <a href="usluge.html">Usluge</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="onama.html">O nama</a><a href="kontakt.html">Kontakt</a><a href="faq.html">Pitanja</a>
+        <a href="izrada-web-stranica-osijek.html">Izrada web stranica Osijek</a><a href="uvjeti.html">Uvjeti korištenja</a><a href="privatnost.html">Pravila privatnosti</a><a href="cjenik.xml">Cjenik (XML)</a><a href="cjenik.csv">Cjenik (CSV)</a>
+      </nav>
+      <span>© 2026 KreirAI. Sva prava pridržana.</span>
+    </div>
+    <div class="foot__contact">
+      <a class="fc fc--tel" href="tel:+385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>092 501 0329</a>
+      <a class="fc fc--wa" href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>WhatsApp</a>
+      <a class="fc fc--vb" href="viber://chat?number=%2B385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>Viber</a>
+    </div>
+    <div class="foot__soc">
+      <span class="foot__soc-l">Pratite nas:</span>
+      <a class="fs fs--ig" href="https://www.instagram.com/kreirai.hr/" target="_blank" rel="noopener" aria-label="KreirAI na Instagramu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+      <a class="fs fs--fb" href="https://www.facebook.com/profile.php?id=61595011559328" target="_blank" rel="noopener" aria-label="KreirAI na Facebooku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.2h-3V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.2H7.7v3.2h2.6V21z"/></svg><span>Facebook</span></a>
+      <a class="fs fs--tt" href="https://www.tiktok.com/@kreirai.hr" target="_blank" rel="noopener" aria-label="KreirAI na TikToku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.2 3c.3 2.3 1.7 3.8 4 4v3.1a7.3 7.3 0 0 1-4-1.2v6.3A5.8 5.8 0 1 1 10.4 9.4v3.2a2.7 2.7 0 1 0 2.7 2.6V3z"/></svg><span>TikTok</span></a>
+    </div>
+    <div class="foot__danger"><button type="button" class="dont" id="dontBtn">Nikako ne stiskajte ovo</button></div>
+    <div class="foot__legal">
+      <p><strong>KreirAI, obrt za računalno stvaralaštvo</strong>, vl. Tomislav Janković · Osijek, Hrvatska · <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> · <a href="tel:+385925010329">092 501 0329</a></p>
+      <p>Nismo u sustavu PDV-a — PDV nije obračunat temeljem čl. 90. st. 1. Zakona o PDV-u. Sve navedene cijene su konačne.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="hud" id="hud" role="region" aria-label="Igrica: bodovi">
+  <div class="hud__score"><small>BODOVI</small><b id="score">000000</b></div>
+  <button type="button" id="sndBtn" aria-pressed="false">🔈 Zvuk</button>
+  <button type="button" class="hud__ach" id="achBtn" aria-label="Otključana postignuća">🏆 <span id="achN">0</span></button>
+  <button type="button" class="hud__min" id="hudMin" aria-label="Sakrij traku s bodovima">–</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><small>Postignuće otključano</small><strong id="toastT">—</strong><em id="toastP">+0</em></div>
+<div class="msg" id="msg" role="status" aria-live="polite" aria-hidden="true">
+  <div class="msg__bar" id="msgBar"><span>1 nova poruka <em>(baci me)</em></span><button class="msg__x" type="button" id="msgX" aria-label="Zatvori poruku">×</button></div>
+  <div class="msg__body"><span class="msg__ico" aria-hidden="true">!</span><div><strong id="msgFrom">Od: vašeg telefona</strong><p id="msgTxt">„Zašto više ne zvonim?“</p></div></div>
+  <div class="msg__btns"><a href="kontakt.html" id="msgGo" data-snd="coin">Obratite se KreirAI-ju</a><button type="button" id="msgC">Zatvori</button></div>
+</div>
+<div id="cookieBanner" class="cookie" hidden role="dialog" aria-live="polite" aria-label="Obavijest o kolačićima">
+  <strong>Kolačić? 🍪</strong>
+  <p>Ova stranica koristi kolačiće/lokalnu pohranu nužnu za rad (npr. pamćenje bodova i postavki). Nastavkom korištenja pristajete na to. Više u <a href="privatnost.html">Pravilima privatnosti</a>.</p>
+  <button id="cookieAccept" type="button" class="btn btn--ink">Slažem se</button>
+</div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+<div class="boom" id="boom" role="alertdialog" aria-modal="true" aria-labelledby="boomT" hidden>
+  <button type="button" class="boom__fix" id="boomFix">↺ Popravi stranicu</button>
+  <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
+</div>
+
+<script src="arcade.js?v=29"></script>
+</body>
+</html>
