@@ -1043,3 +1043,8 @@ a.kcard:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--coral)}
 @media (max-width:1060px){.os-work{grid-template-columns:1fr}.os-rev{transform:none}.os-pik{width:130px;right:4%;bottom:18px}}
 @media (max-width:760px){.os-pik{position:relative;right:auto;bottom:auto;width:120px;margin:28px 0 -10px auto;display:block}.os-pik__say{font-size:1.05rem}}
 @media (prefers-reduced-motion:reduce){.os-pik__say{animation:none}}
+/* blog: česta pitanja */
+.post-faq{display:grid;gap:12px;margin-top:18px}
+.post-faq__i{background:#fff;border:3px solid var(--ink);border-radius:12px;box-shadow:4px 4px 0 var(--ink);padding:14px 18px 16px}
+.post-faq__i h3{font-size:1.15rem!important;line-height:1.2;margin:0!important;font-weight:900}
+.post-faq__i p{margin-top:6px!important}

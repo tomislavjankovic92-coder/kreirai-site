@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<script>
+  // SEO: jedna adresa po stranici. GitHub Pages ne zna raditi 301
+  // preusmjeravanja, pa svaku "drugu" adresu iste stranice odmah
+  // prebacujemo na službenu (ista kao <link rel="canonical">):
+  // www.kreirai.hr → kreirai.hr, /index.html → /, /portfolio → /portfolio.html
+  (function () {
+    var h = location.hostname;
+    if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
+    var p = location.pathname, n = p;
+    if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike|izrada-web-stranica-osijek|web-stranica-za-obrtnike|nkd-sifra-izrada-web-stranica)\/?$/);
+    if (m) n = '/' + m[1] + '.html';
+    if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
+  })();
+</script>
+<script>
+  // Spriječi preglednik da pri osvježavanju (refresh) stranice vrati
+  // korisnika na mjesto gdje je zadnje skrolao — stranica uvijek kreće
+  // od vrha. Mora se postaviti što prije, prije nego preglednik stigne
+  // primijeniti svoje zadano ponašanje vraćanja scroll pozicije.
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://d8j0ntlcm91z4.cloudfront.net; media-src 'self' https://d8j0ntlcm91z4.cloudfront.net; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NKD šifra za obrt za izradu web stranica (NKD 2025.) | KreirAI</title>
+<meta name="description" content="Koju NKD 2025 šifru registrirati za izradu web stranica, što je zamijenilo staru 62.01, kako pronaći šifru za bilo koji obrt i po čemu se NKD razlikuje od KPD-a.">
+<link rel="canonical" href="https://kreirai.hr/nkd-sifra-izrada-web-stranica.html">
+
+<!-- Social share preview (link thumbnail) -->
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:section" content="Digitalni marketing">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:url" content="https://kreirai.hr/nkd-sifra-izrada-web-stranica.html">
+<meta property="og:site_name" content="KreirAI">
+<meta property="og:title" content="NKD šifra za obrt za izradu web stranica (NKD 2025.)">
+<meta property="og:description" content="Koju NKD 2025 šifru registrirati za izradu web stranica, što je zamijenilo staru 62.01, kako pronaći šifru za bilo koji obrt i po čemu se NKD razlikuje od KPD-a.">
+<meta property="og:image" content="https://kreirai.hr/blog-nkd-thumb.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Obrtnica s upisanom NKD šifrom 62.10 Računalno programiranje i maskota Pikso">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NKD šifra za obrt za izradu web stranica (NKD 2025.)">
+<meta name="twitter:description" content="Koju NKD 2025 šifru registrirati za izradu web stranica, što je zamijenilo staru 62.01, kako pronaći šifru za bilo koji obrt i po čemu se NKD razlikuje od KPD-a.">
+<meta name="twitter:image" content="https://kreirai.hr/blog-nkd-thumb.jpg">
+
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-180.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="arcade.css?v=30">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://kreirai.hr/nkd-sifra-izrada-web-stranica.html#article",
+      "mainEntityOfPage": "https://kreirai.hr/nkd-sifra-izrada-web-stranica.html",
+      "headline": "Koja NKD šifra za obrt za izradu web stranica? (NKD 2025.)",
+      "description": "Koju NKD 2025 šifru registrirati za izradu web stranica, što je zamijenilo staru 62.01, kako pronaći šifru za bilo koji obrt i po čemu se NKD razlikuje od KPD-a.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://kreirai.hr/blog-nkd-thumb.jpg",
+        "width": 1200,
+        "height": 675
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "hr",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "url": "https://kreirai.hr/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kreirai.hr/#organization",
+        "name": "KreirAI",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://kreirai.hr/logo-512.png"
+        }
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://kreirai.hr/blog.html#blog",
+        "name": "KreirAI blog"
+      },
+      "keywords": "NKD šifra izrada web stranica, obrt NKD izrada web stranice, NKD 2025, 62.10 računalno programiranje, NKD za obrt"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://kreirai.hr/nkd-sifra-izrada-web-stranica.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Početna",
+          "item": "https://kreirai.hr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://kreirai.hr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "NKD šifra za izradu weba",
+          "item": "https://kreirai.hr/nkd-sifra-izrada-web-stranica.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="no-js">
+<a class="sr-only" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="nav" id="top">
+  <a class="nav__logo" href="/" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+  <nav class="nav__links" aria-label="Glavni izbornik">
+    <a href="/">Početna</a>
+    <a href="usluge.html">Usluge</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="blog.html" aria-current="page">Blog</a>
+    <a href="onama.html">O nama</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="faq.html">Pitanja</a>
+  </nav>
+  <span class="nav__spacer"></span>
+  <a class="nav__cta" href="kontakt.html" data-snd="coin">Zatražite <span>ponudu</span></a>
+  <button class="nav__burger" id="burger" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+<nav class="menu" id="menu" aria-label="Mobilni izbornik">
+  <a href="/">Početna</a>
+  <a href="usluge.html">Usluge</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="blog.html">Blog</a>
+  <a href="onama.html">O nama</a>
+  <a href="kontakt.html">Kontakt</a>
+  <a href="faq.html">Pitanja</a>
+  <a class="btn btn--lemon" href="kontakt.html">Zatražite ponudu</a>
+  <div class="menu__contact"><a href="tel:+385925010329">Nazovite: 092 501 0329</a><a href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B385925010329">Viber</a></div>
+</nav>
+
+<main id="sadrzaj">
+<section class="phero" style="padding-bottom:110px">
+  <div class="wrap post">
+    <nav aria-label="Putanja" class="post-crumbs">
+<a href="/">Početna</a><span aria-hidden="true">/</span><a href="blog.html">Blog</a><span aria-hidden="true">/</span><span>NKD šifra za izradu weba</span>
+</nav>
+    <h1 class="post-title rv">Koja NKD šifra za obrt za izradu web stranica? (NKD 2025.)</h1>
+    <div class="post-meta">
+<time datetime="2026-12-07">7. prosinca 2026.</time><i aria-hidden="true"></i><span>KreirAI</span><i aria-hidden="true"></i><span>4 min čitanja</span>
+</div>
+  </div>
+</section>
+<div class="post-wrap sec--grid" data-ach="Čitate blog članak" id="clanak">
+  <div class="wrap post">
+    <figure class="post-cover rv" style="margin-top:-150px"><img src="blog-nkd-thumb.jpg" alt="Obrtnica s upisanom NKD šifrom 62.10 Računalno programiranje i maskota Pikso" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+    <div class="post-body">
+<div class="post-answer">
+<span class="label">Kratki odgovor</span>
+<p>Od 1. siječnja 2025. u Hrvatskoj se primjenjuje nova klasifikacija djelatnosti, <strong>NKD 2025</strong>. Za izradu web stranica i aplikacija u praksi se najčešće registrira razred <strong>62.10 Računalno programiranje</strong>, koji je zamijenio stari 62.01. Uz njega obrti često registriraju i srodne djelatnosti: IT savjetovanje (62.20), ostale IT usluge (62.90) ili grafički dizajn (74.12). Šifru za bilo koju djelatnost provjerite u službenoj tražilici Državnog zavoda za statistiku.</p>
+</div>
+<p>Kad otvarate obrt, jedno od prvih pitanja je koju djelatnost upisati. Ako se bavite izradom web stranica, odgovor nije očit. U klasifikaciji nema razreda koji se zove „izrada web stranica“, a stari vodiči i dalje spominju šifre koje više ne vrijede.</p>
+<p>U ovom tekstu objašnjavamo koje se šifre koriste za izradu weba po novoj klasifikaciji, kako pronaći šifru za bilo koji obrt i po čemu se NKD razlikuje od KPD oznaka koje trebaju na eRačunu.</p>
+<div class="post-warn"><p>Ovo je informativni vodič. Konačan odabir djelatnosti ovisi o tome što stvarno radite, pa ga prije registracije provjerite s knjigovođom ili u obrtnom registru.</p></div>
+<h2 id="nkd-2025">Što je NKD i zašto se promijenio</h2>
+<p><strong>NKD (Nacionalna klasifikacija djelatnosti)</strong> je službeni popis djelatnosti kojim se opisuje čime se tvrtka ili obrt bavi. Koristi se pri registraciji, u statistici i u brojnim obrascima.</p>
+<p>Odlukom Vlade (NN 47/2024) od 1. siječnja 2025. primjenjuje se <strong>NKD 2025</strong>, usklađen s novom europskom klasifikacijom. Mnogi razredi u IT-u su promijenjeni, pa šifre iz starijih vodiča poput 62.01 ili 63.11 više nisu ispravne za novu prijavu.</p>
+<h2 id="sifre">NKD šifre za izradu web stranica</h2>
+<div class="post-table post-compare">
+<table>
+<thead><tr><th scope="col">Šifra (NKD 2025)</th><th scope="col">Službeni naziv</th><th scope="col">Kada je relevantna</th></tr></thead>
+<tbody>
+<tr><td>62.10</td><td>Računalno programiranje</td><td>Izrada web stranica, webshopova i aplikacija po narudžbi. Najčešći izbor za izradu weba.</td></tr>
+<tr><td>62.20</td><td>Računalno savjetovanje i djelatnosti upravljanja računalnom opremom</td><td>Savjetovanje o sustavima, softveru i IT rješenjima.</td></tr>
+<tr><td>62.90</td><td>Ostale uslužne djelatnosti u vezi s informacijskom tehnologijom i računalima</td><td>Ostale IT usluge koje ne spadaju u programiranje ni savjetovanje.</td></tr>
+<tr><td>63.10</td><td>Računalna infrastruktura, obrada podataka, usluge poslužitelja i povezane djelatnosti</td><td>Ako pružate infrastrukturu i usluge poslužitelja.</td></tr>
+<tr><td>74.12</td><td>Djelatnosti grafičkog dizajna i vizualnih komunikacija</td><td>Dizajn logotipa, vizualnog identiteta i grafike.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Razred 62.10 ima i nacionalne podrazrede: <strong>62.10.1</strong> za programiranje videoigara i <strong>62.10.9</strong> za ostalo računalno programiranje, u koje se u praksi svrstava izrada web stranica i aplikacija. Stari razred 62.01 iz NKD-a 2007. preoblikovan je upravo u razred 62.10.</p>
+<div class="post-tip"><p><strong>Više djelatnosti, jedan obrt.</strong> Obrt u pravilu može imati upisano više djelatnosti. Ako uz izradu weba radite i dizajn logotipa ili održavanje sustava, upišite i te djelatnosti, ali samo one koje stvarno obavljate.</p></div>
+<h2 id="pronaci">Kako pronaći NKD šifru za bilo koji obrt</h2>
+<ol class="post-steps">
+<li><strong>Otvorite NKD tražilicu</strong> Državnog zavoda za statistiku (DZS), gdje je objavljena cijela klasifikacija NKD 2025.</li>
+<li><strong>Upišite ključnu riječ</strong> koja opisuje vaš posao, npr. „frizer“, „vodoinstalater“ ili „programiranje“.</li>
+<li><strong>Pročitajte objašnjenje razreda.</strong> Uz svaki razred piše što obuhvaća, a često i što ne obuhvaća. To je važnije od samog naziva.</li>
+<li><strong>Provjerite s knjigovođom</strong> ili u obrtnom registru prije prijave, osobito ako vaš posao spaja nekoliko djelatnosti.</li>
+</ol>
+<h2 id="kpd">NKD nije isto što i KPD na eRačunu</h2>
+<p>Ove dvije oznake lako je pomiješati:</p>
+<ul class="post-list">
+<li><strong>NKD</strong> opisuje <strong>djelatnost</strong> kojom se obrt bavi, a upisuje se pri registraciji.</li>
+<li><strong>KPD</strong> (klasifikacija proizvoda po djelatnostima) opisuje pojedini <strong>proizvod ili uslugu</strong>, a navodi se uz stavke na eRačunu.</li>
+</ul>
+<p>Paušalni obrtnici eRačune poslovnim kupcima izdaju od 1. siječnja 2027., pa će tada trebati i KPD oznake za usluge koje naplaćuju. Više o tome pišemo u članku <a href="eracun-pausalni-obrt-2027.html">eRačun za paušalni obrt od 2027.</a></p>
+<h2 id="primjer">Primjer: novi obrt za izradu weba</h2>
+<div class="post-example">
+<p>(Izmišljeni primjer za ilustraciju.) Petra iz Vinkovaca otvara obrt i planira izrađivati web stranice, a povremeno i logotipe. U starom vodiču s interneta pronađe šifru 62.01, ali u DZS-ovoj tražilici vidi da po NKD-u 2025 ta šifra više ne postoji i da je zamijenjena razredom 62.10.</p>
+<p>Za glavnu djelatnost upiše 62.10, a uz nju i 74.12 za grafički dizajn. Prije prijave sve provjeri s knjigovođom, koji joj pomogne odabrati i način oporezivanja.</p>
+</div>
+<h2 id="novi-obrt">Otvarate obrt? Ne zaboravite ni ovo</h2>
+<p>Djelatnost je tek prvi korak. Kad je obrt registriran, kupci vas moraju moći pronaći. Tri stvari isplati se riješiti odmah na početku:</p>
+<ul class="post-q">
+<li><strong>Domena</strong> na ime obrta. Pročitajte <a href="registracija-hr-domene-za-obrt.html">kako odabrati i registrirati .hr domenu za obrt</a>.</li>
+<li><strong>Google profil tvrtke</strong>, besplatan i presudan za lokalne kupce. Pogledajte <a href="google-profil-tvrtke.html">kako ga otvoriti i urediti</a>.</li>
+<li><strong>Web stranica</strong> s uslugama, cijenama i kontaktom. Pročitajte <a href="sto-pripremiti-prije-izrade-web-stranice.html">što pripremiti prije izrade</a>.</li>
+</ul>
+<h2 id="zakljucak">Zaključak</h2>
+<p>Za izradu web stranica po NKD-u 2025 najčešće se registrira razred 62.10 Računalno programiranje, a stare šifre poput 62.01 više ne treba koristiti. Šifru za bilo koju djelatnost provjerite u DZS-ovoj tražilici. Ne zaboravite ni da je NKD oznaka djelatnosti, dok KPD oznake trebate za stavke na eRačunu.</p>
+<div class="post-cta">
+<h3>Novi obrt treba i web stranicu</h3>
+<p>Radimo <a href="/">izradu web stranica za obrte</a> i male tvrtke: gotovo za 10 dana, s domenom na vaše ime, Google profilom i osnovnim SEO-om. Pišite nam na <a href="mailto:info@kreirai.hr">info@kreirai.hr</a>.</p>
+<div class="btn-row">
+<a class="btn btn--ink" href="kontakt.html">Javite nam se <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn--white" href="koliko-kosta-web-stranica-za-obrt.html">Koliko košta stranica?</a>
+</div>
+</div>
+<a class="post-related" href="eracun-pausalni-obrt-2027.html">
+<small>Pročitajte i</small>
+<strong>eRačun za paušalni obrt od 2027.: što se mijenja i što napraviti →</strong>
+</a>
+<a class="post-related" href="web-stranica-za-obrtnike.html">
+<small>Pročitajte i</small>
+<strong>Web stranica za obrtnike: 10 stvari koje mora imati →</strong>
+</a>
+<div class="post-sources">
+<h2>Izvori</h2>
+<ul class="post-list">
+<li><a href="https://narodne-novine.nn.hr/clanci/sluzbeni/2024_04_47_800.html" rel="noopener" target="_blank">Odluka o Nacionalnoj klasifikaciji djelatnosti 2025. – NKD 2025. (NN 47/2024)</a></li>
+<li><a href="https://dzs.gov.hr/UserDocsImages/dokumenti/Razlike%20izme%C4%91u%20NKD%202007%20i%20NKD%202025..pdf" rel="noopener" target="_blank">DZS: Razlike između NKD 2007. i NKD 2025.</a></li>
+<li><a href="https://web.dzs.hr/App/NKD_Browser/assets/docs/NKD_2025_Statisti%C4%8Dka_klasifikacija_(publikacija).pdf" rel="noopener" target="_blank">DZS: NKD 2025. – statistička klasifikacija djelatnosti (publikacija)</a></li>
+</ul>
+</div>
+</div>
+    <p class="post-back"><a class="btn btn--white" href="blog.html">← Svi članci</a></p>
+  </div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot__mark" aria-hidden="true"><div>
+    <span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span>
+  </div></div>
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="nav__logo" href="/" style="height:52px;border-radius:8px" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+      <nav aria-label="Podnožje">
+        <a href="usluge.html">Usluge</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="onama.html">O nama</a><a href="kontakt.html">Kontakt</a><a href="faq.html">Pitanja</a>
+        <a href="izrada-web-stranica-osijek.html">Izrada web stranica Osijek</a><a href="uvjeti.html">Uvjeti korištenja</a><a href="privatnost.html">Pravila privatnosti</a><a href="cjenik.xml">Cjenik (XML)</a><a href="cjenik.csv">Cjenik (CSV)</a>
+      </nav>
+      <span>© 2026 KreirAI. Sva prava pridržana.</span>
+    </div>
+    <div class="foot__contact">
+      <a class="fc fc--tel" href="tel:+385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>092 501 0329</a>
+      <a class="fc fc--wa" href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>WhatsApp</a>
+      <a class="fc fc--vb" href="viber://chat?number=%2B385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>Viber</a>
+    </div>
+    <div class="foot__soc">
+      <span class="foot__soc-l">Pratite nas:</span>
+      <a class="fs fs--ig" href="https://www.instagram.com/kreirai.hr/" target="_blank" rel="noopener" aria-label="KreirAI na Instagramu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+      <a class="fs fs--fb" href="https://www.facebook.com/profile.php?id=61595011559328" target="_blank" rel="noopener" aria-label="KreirAI na Facebooku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.2h-3V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.2H7.7v3.2h2.6V21z"/></svg><span>Facebook</span></a>
+      <a class="fs fs--tt" href="https://www.tiktok.com/@kreirai.hr" target="_blank" rel="noopener" aria-label="KreirAI na TikToku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.2 3c.3 2.3 1.7 3.8 4 4v3.1a7.3 7.3 0 0 1-4-1.2v6.3A5.8 5.8 0 1 1 10.4 9.4v3.2a2.7 2.7 0 1 0 2.7 2.6V3z"/></svg><span>TikTok</span></a>
+    </div>
+    <div class="foot__danger"><button type="button" class="dont" id="dontBtn">Nikako ne stiskajte ovo</button></div>
+    <div class="foot__legal">
+      <p><strong>KreirAI, obrt za računalno stvaralaštvo</strong>, vl. Tomislav Janković · Osijek, Hrvatska · <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> · <a href="tel:+385925010329">092 501 0329</a></p>
+      <p>Nismo u sustavu PDV-a — PDV nije obračunat temeljem čl. 90. st. 1. Zakona o PDV-u. Sve navedene cijene su konačne.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="hud" id="hud" role="region" aria-label="Igrica: bodovi">
+  <div class="hud__score"><small>BODOVI</small><b id="score">000000</b></div>
+  <button type="button" id="sndBtn" aria-pressed="false">🔈 Zvuk</button>
+  <button type="button" class="hud__ach" id="achBtn" aria-label="Otključana postignuća">🏆 <span id="achN">0</span></button>
+  <button type="button" class="hud__min" id="hudMin" aria-label="Sakrij traku s bodovima">–</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><small>Postignuće otključano</small><strong id="toastT">—</strong><em id="toastP">+0</em></div>
+<div class="msg" id="msg" role="status" aria-live="polite" aria-hidden="true">
+  <div class="msg__bar" id="msgBar"><span>1 nova poruka <em>(baci me)</em></span><button class="msg__x" type="button" id="msgX" aria-label="Zatvori poruku">×</button></div>
+  <div class="msg__body"><span class="msg__ico" aria-hidden="true">!</span><div><strong id="msgFrom">Od: vašeg telefona</strong><p id="msgTxt">„Zašto više ne zvonim?“</p></div></div>
+  <div class="msg__btns"><a href="kontakt.html" id="msgGo" data-snd="coin">Obratite se KreirAI-ju</a><button type="button" id="msgC">Zatvori</button></div>
+</div>
+<div id="cookieBanner" class="cookie" hidden role="dialog" aria-live="polite" aria-label="Obavijest o kolačićima">
+  <strong>Kolačić? 🍪</strong>
+  <p>Ova stranica koristi kolačiće/lokalnu pohranu nužnu za rad (npr. pamćenje bodova i postavki). Nastavkom korištenja pristajete na to. Više u <a href="privatnost.html">Pravilima privatnosti</a>.</p>
+  <button id="cookieAccept" type="button" class="btn btn--ink">Slažem se</button>
+</div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+<div class="boom" id="boom" role="alertdialog" aria-modal="true" aria-labelledby="boomT" hidden>
+  <button type="button" class="boom__fix" id="boomFix">↺ Popravi stranicu</button>
+  <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
+</div>
+
+<script src="arcade.js?v=30"></script>
+</body>
+</html>
