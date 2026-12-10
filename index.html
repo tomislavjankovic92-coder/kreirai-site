@@ -12,7 +12,7 @@
     if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
     var p = location.pathname, n = p;
     if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
-    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike|izrada-web-stranica-osijek|web-stranica-za-obrtnike|nkd-sifra-izrada-web-stranica)\/?$/);
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike|izrada-web-stranica-osijek|web-stranica-za-obrtnike|nkd-sifra-izrada-web-stranica|web-stranica-za-gradevinski-obrt|kako-odabrati-izradivaca-web-stranice)\/?$/);
     if (m) n = '/' + m[1] + '.html';
     if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
   })();
@@ -57,7 +57,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="arcade.css?v=30">
+<link rel="stylesheet" href="arcade.css?v=31">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -264,6 +264,7 @@
       </div>
       <div class="stk stk--burst pop s5" data-stk style="--r:-12deg;animation-delay:1.2s" aria-hidden="true">990 €<br>jednom<br>i gotovo</div>
       <div class="stk stk--hazard pop s6" data-stk style="--r:-4deg;animation-delay:1.35s" aria-hidden="true"><span>Oprez: stranica koja donosi upite</span></div>
+      <div class="stk stk--xmas pop s7" data-stk style="--r:6deg;animation-delay:1.5s" aria-hidden="true">Sretan Božić!<small>i uspješna 2027.</small></div>
       <span class="hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>povuci naljepnice</span>
       <button type="button" class="pikso" id="pikso" aria-label="Pikso, maskota KreirAI-ja — kliknite za pozdrav">
         <span class="pikso__say" aria-hidden="true">Bok, ja sam Pikso!</span>
@@ -277,12 +278,12 @@
 <div class="tapes" id="tapes">
   <p class="sr-only">Usluge: Web stranice za 10 dana, Web i mobilne aplikacije, Hosting i održavanje, SEO optimizacija, Web trgovine, NFC kartice za recenzije.</p>
   <div class="tape tape--a" aria-hidden="true"><div class="tape__track">
-    <span>Web stranice za 10 dana</span><span>Web i mobilne aplikacije</span><span>Hosting i održavanje</span><span>SEO optimizacija</span><span>Web trgovine</span><span>NFC kartice za recenzije</span>
-    <span>Web stranice za 10 dana</span><span>Web i mobilne aplikacije</span><span>Hosting i održavanje</span><span>SEO optimizacija</span><span>Web trgovine</span><span>NFC kartice za recenzije</span>
+    <span>Web stranice za 10 dana</span><span>Web i mobilne aplikacije</span><span>Hosting i održavanje</span><span>SEO optimizacija</span><span>Web trgovine</span><span>NFC kartice za recenzije</span><span>Sretan Božić</span><span>Ho-ho-hosting uključen</span>
+    <span>Web stranice za 10 dana</span><span>Web i mobilne aplikacije</span><span>Hosting i održavanje</span><span>SEO optimizacija</span><span>Web trgovine</span><span>NFC kartice za recenzije</span><span>Sretan Božić</span><span>Ho-ho-hosting uključen</span>
   </div></div>
   <div class="tape tape--b" aria-hidden="true"><div class="tape__track">
-    <span>Ideja u posao</span><span>AI brzina</span><span>Ljudska revizija</span><span>Osijek</span><span>Cijela Hrvatska</span><span>Bez agencijske birokracije</span>
-    <span>Ideja u posao</span><span>AI brzina</span><span>Ljudska revizija</span><span>Osijek</span><span>Cijela Hrvatska</span><span>Bez agencijske birokracije</span>
+    <span>Ideja u posao</span><span>AI brzina</span><span>Ljudska revizija</span><span>Osijek</span><span>Cijela Hrvatska</span><span>Bez agencijske birokracije</span><span>Sretni blagdani</span>
+    <span>Ideja u posao</span><span>AI brzina</span><span>Ljudska revizija</span><span>Osijek</span><span>Cijela Hrvatska</span><span>Bez agencijske birokracije</span><span>Sretni blagdani</span>
   </div></div>
 </div>
 
@@ -595,6 +596,6 @@
   <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
 </div>
 
-<script src="arcade.js?v=30"></script>
+<script src="arcade.js?v=31"></script>
 </body>
 </html>

@@ -207,13 +207,13 @@
   var msg = $('#msg');
   if (msg && !/kontakt/.test(location.pathname)) (function () {
     var MSGS = [
-      ['Od: vašeg telefona', '„Zašto više ne zvonim?“'],
-      ['Od: vašeg inboxa', '„Ovdje je tiho. Sumnjivo tiho.“'],
-      ['Od: Googlea', '„Tražio sam vas na prvoj stranici. Nema vas.“'],
-      ['Od: vaše blagajne', '„Gladna sam. Pošaljite kupce.“'],
-      ['Od: posjetitelja', '„Stranica se učitava 8 sekundi? Idem kod konkurencije.“'],
-      ['Od: konkurencije', '„Hvala što još uvijek nemate novu stranicu.“'],
-      ['Od: stare stranice', '„Učitavam se… još malo… samo malo…“']
+      ['Od: Djeda Mraza', '„Na listi želja svi traže isto: novu web stranicu.“'],
+      ['Od: vašeg telefona', '„Za Božić želim samo jedno: da zvonim.“'],
+      ['Od: sobova', '„Rudolf je našao konkurenciju na Googleu. Vas nije.“'],
+      ['Od: snjegovića', '„Vaša stara stranica se učitava sporije nego što se ja topim.“'],
+      ['Od: vaše blagajne', '„Siječanj je dug. Pošaljite kupce.“'],
+      ['Od: Pikse', '„Ho-ho-hosting je uključen u 90 €/mj.“'],
+      ['Od: konkurencije', '„Hvala što ste i ove godine ostali bez nove stranice.“']
     ];
     var MAX = 3, FIRST = 20000, GAP = 70000;
     var mobile = matchMedia('(max-width: 760px)').matches, LIFE = mobile ? 11000 : 18000;
@@ -417,6 +417,9 @@
   (function () {
     if (navigator.webdriver || /bot|crawl|spider|lighthouse|headless/i.test(navigator.userAgent)) return;
     var orig = doc.title, away = [
+      '🎄 Sretan Božić od KreirAI-ja',
+      '🎅 Ho-ho-hosting vas čeka',
+      '❄️ Vani je hladno, vratite se…',
       '📞 Zvoni! Vratite se…',
       'Psst… stranica vas čeka 👀',
       'Telefon vam se dosađuje 😴',
@@ -430,7 +433,7 @@
         i = 0; doc.title = away[0];
         t = setInterval(function () { i = (i + 1) % away.length; doc.title = away[i]; }, 2000);
       } else {
-        doc.title = 'Bok opet! 👋 Igrač 1 se vratio';
+        doc.title = 'Bok opet! 🎄 Igrač 1 se vratio';
         back = setTimeout(function () { doc.title = orig; }, 1800);
       }
     });
@@ -460,4 +463,69 @@
   var KEY = 'kreirai-cookie-consent', cb = $('#cookieBanner'), ok = false;
   try { ok = !!localStorage.getItem(KEY); } catch (e) {}
   if (cb && !ok) { cb.hidden = false; $('#cookieAccept').addEventListener('click', function () { try { localStorage.setItem(KEY, '1'); } catch (e) {} cb.hidden = true; coin(); }); }
+})();
+
+/* ================= BOŽIĆNI MOD ================= */
+(function () {
+  'use strict';
+  var d = document, reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var COLS = ['#FF6F59', '#FFE14A', '#00C27A', '#2E37FF', '#FF4FA3', '#E5252A'];
+  /* --- lampice --- */
+  var L = d.createElement('div'); L.className = 'xm-lights'; L.setAttribute('aria-hidden', 'true');
+  function lights() {
+    var w = window.innerWidth, step = w < 700 ? 52 : 68, n = Math.ceil(w / step) + 1, h = '', path = 'M0 2';
+    for (var i = 0; i < n; i++) { var x = i * step; path += ' Q' + (x + step / 2) + ' 20 ' + (x + step) + ' 2'; }
+    h += '<svg viewBox="0 0 ' + (n * step) + ' 44" preserveAspectRatio="none" style="width:' + (n * step) + 'px"><path d="' + path + '" fill="none" stroke="#0B0B10" stroke-width="2.5"/></svg>';
+    for (var j = 0; j < n; j++) { var bx = j * step + step / 2 - 8; h += '<span class="xm-bulb" style="left:' + bx + 'px;top:12px;--c:' + COLS[j % COLS.length] + ';--d:' + (-(j % 4) * 0.6) + 's;transform:rotate(' + ((j % 2) ? 6 : -6) + 'deg)"><i></i></span>'; }
+    L.innerHTML = h;
+  }
+  lights(); d.body.appendChild(L);
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(lights, 200); });
+
+  /* --- pikselni snijeg --- */
+  if (!reduce) {
+    var cv = d.createElement('canvas'); cv.id = 'xmSnow'; cv.setAttribute('aria-hidden', 'true'); d.body.appendChild(cv);
+    var cx = cv.getContext('2d'), W, H, dpr, F = [];
+    function size() { dpr = Math.min(window.devicePixelRatio || 1, 2); W = window.innerWidth; H = window.innerHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    size(); window.addEventListener('resize', size);
+    var N = W < 700 ? 18 : 34;
+    for (var k = 0; k < N; k++) F.push({ x: Math.random() * W, y: Math.random() * H, s: Math.random() < .35 ? 5 : (Math.random() < .5 ? 4 : 3), v: 18 + Math.random() * 26, a: Math.random() * 6.28, w: .6 + Math.random() * .8 });
+    function flake(f) {
+      var c = f.s, x = Math.round(f.x), y = Math.round(f.y);
+      cx.fillStyle = 'rgba(11,11,16,.55)';
+      cx.fillRect(x - 1, y + c - 1, c * 3 + 2, c + 2); cx.fillRect(x + c - 1, y - 1, c + 2, c * 3 + 2);
+      cx.fillStyle = '#fff';
+      cx.fillRect(x, y + c, c * 3, c); cx.fillRect(x + c, y, c, c * 3);
+    }
+    var last = 0;
+    function loop(t) {
+      var dt = Math.min((t - last) / 1000 || 0, .05); last = t;
+      if (!d.hidden) {
+        cx.clearRect(0, 0, W, H);
+        for (var i = 0; i < F.length; i++) { var f = F[i]; f.y += f.v * dt; f.a += dt * f.w; f.x += Math.sin(f.a) * 12 * dt;
+          if (f.y > H + 10) { f.y = -12; f.x = Math.random() * W; } flake(f); }
+      }
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  }
+
+  /* --- Pikso s Djedica kapom --- */
+  function hat() {
+    var R = [[9, 10, 45], [8, 12, 44], [7, 14, 43], [6, 16, 42], [5, 19, 42], [4, 22, 42], [3, 27, 44], [2, 32, 46]];
+    var s = '', i;
+    for (i = 0; i < R.length; i++) s += '<rect x="' + (R[i][1] - 1) + '" y="' + (R[i][0] - 1) + '" width="' + (R[i][2] - R[i][1] + 3) + '" height="3" fill="#0B0B10"/>';
+    for (i = 0; i < R.length; i++) s += '<rect x="' + R[i][1] + '" y="' + R[i][0] + '" width="' + (R[i][2] - R[i][1] + 1) + '" height="1" fill="' + (i === 0 ? '#B5161B' : '#E5252A') + '"/>';
+    s += '<rect x="13" y="6" width="3" height="1" fill="#FF6B6E"/><rect x="17" y="4" width="2" height="1" fill="#FF6B6E"/>';
+    s += '<rect x="7" y="9" width="42" height="6" fill="#0B0B10"/><rect x="8" y="10" width="40" height="4" fill="#FFFFFF"/><rect x="8" y="13" width="40" height="1" fill="#DDE3F0"/>';
+    s += '<g class="xm-pom"><rect x="45" y="0" width="7" height="7" fill="#0B0B10"/><rect x="46" y="1" width="5" height="5" fill="#FFFFFF"/><rect x="46" y="1" width="1" height="1" fill="#0B0B10"/><rect x="50" y="1" width="1" height="1" fill="#0B0B10"/><rect x="46" y="5" width="1" height="1" fill="#0B0B10"/><rect x="50" y="5" width="1" height="1" fill="#0B0B10"/></g>';
+    return s;
+  }
+  d.querySelectorAll('.pikso__svg').forEach(function (svg) {
+    var g = svg.querySelector('.pikso__body') || svg, h = d.createElementNS('http://www.w3.org/2000/svg', 'g');
+    h.setAttribute('class', 'pikso__hat'); h.innerHTML = hat(); g.appendChild(h);
+    var host = svg.closest('.pikso, .os-pik'); if (host) host.classList.add('pikso--xmas');
+  });
+  var say = d.querySelector('.pikso__say'); if (say) say.textContent = 'Ho ho ho! Sretan Božić!';
+  var osSay = d.querySelector('.os-pik__say'); if (osSay) osSay.textContent = 'Sretan Božić iz Osijeka!';
 })();

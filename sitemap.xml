@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://kreirai.hr/blog.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -147,6 +147,18 @@
   <url>
     <loc>https://kreirai.hr/nkd-sifra-izrada-web-stranica.html</loc>
     <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kreirai.hr/web-stranica-za-gradevinski-obrt.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://kreirai.hr/kako-odabrati-izradivaca-web-stranice.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
