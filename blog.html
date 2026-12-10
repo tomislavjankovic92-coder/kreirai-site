@@ -12,7 +12,7 @@
     if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
     var p = location.pathname, n = p;
     if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
-    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike|izrada-web-stranica-osijek|web-stranica-za-obrtnike|nkd-sifra-izrada-web-stranica)\/?$/);
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike|izrada-web-stranica-osijek|web-stranica-za-obrtnike|nkd-sifra-izrada-web-stranica|web-stranica-za-gradevinski-obrt|kako-odabrati-izradivaca-web-stranice)\/?$/);
     if (m) n = '/' + m[1] + '.html';
     if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
   })();
@@ -89,6 +89,22 @@
         "@id": "https://kreirai.hr/#organization"
       },
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://kreirai.hr/web-stranica-za-gradevinski-obrt.html#article",
+          "headline": "Web stranica za građevinske i servisne obrte: što mora imati da donosi upite",
+          "url": "https://kreirai.hr/web-stranica-za-gradevinski-obrt.html",
+          "datePublished": "2026-12-10",
+          "image": "https://kreirai.hr/blog-gradevinski-thumb.jpg"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://kreirai.hr/kako-odabrati-izradivaca-web-stranice.html#article",
+          "headline": "Kako odabrati tko će vam izraditi web stranicu: 10 pitanja prije potpisivanja",
+          "url": "https://kreirai.hr/kako-odabrati-izradivaca-web-stranice.html",
+          "datePublished": "2026-12-10",
+          "image": "https://kreirai.hr/blog-odabir-thumb.jpg"
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://kreirai.hr/web-stranica-za-obrtnike.html#article",
@@ -256,10 +272,28 @@
 <section class="sec sec--paper sec--grid" id="blog" data-ach="Otvorili ste blog">
   <div class="wrap">
     <div class="bgrid">
+    <a class="bcard rv" href="web-stranica-za-gradevinski-obrt.html" style="--dl:0.0s">
+      <div class="bcard__img"><img src="blog-gradevinski-thumb.jpg" alt="Web stranica građevinskog obrta s fotografijama prije i poslije, popisom mjesta rada i gumbom za poziv, uz maskotu Pikso" width="1200" height="675" loading="eager" decoding="async"></div>
+      <div class="bcard__body">
+        <div class="bcard__meta"><span class="tag">Novo</span><time datetime="2026-12-10">10. prosinca 2026. · 5 min čitanja</time></div>
+        <h2>Web stranica za građevinske i servisne obrte: što mora imati da donosi upite</h2>
+        <p>Što web stranica za vodoinstalatera, izolatera ili građevinski obrt mora imati da donosi upite: područje rada, stranica po usluzi, fotografije i primjeri iz prakse.</p>
+        <span class="pf__go">Pročitajte članak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="bcard rv" href="kako-odabrati-izradivaca-web-stranice.html" style="--dl:0.0s">
+      <div class="bcard__img"><img src="blog-odabir-thumb.jpg" alt="Popis od 10 pitanja za izrađivača web stranice s potpisanim ugovorom i maskotom Pikso" width="1200" height="675" loading="eager" decoding="async"></div>
+      <div class="bcard__body">
+        <div class="bcard__meta"><span class="tag">Vodič</span><time datetime="2026-12-10">10. prosinca 2026. · 4 min čitanja</time></div>
+        <h2>Kako odabrati tko će vam izraditi web stranicu: 10 pitanja prije potpisivanja</h2>
+        <p>Na čije ime je domena, tko je vlasnik koda, što ulazi u cijenu i tko održava stranicu. 10 pitanja koja postavite svakom izrađivaču web stranice prije ugovora.</p>
+        <span class="pf__go">Pročitajte članak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
     <a class="bcard rv" href="web-stranica-za-obrtnike.html" style="--dl:0.0s">
       <div class="bcard__img"><img src="blog-obrtnici-thumb.jpg" alt="Web stranica obrtnika na mobitelu s gumbom za poziv i kontrolnim popisom od 10 stavki, uz maskotu Pikso" width="1200" height="675" loading="eager" decoding="async"></div>
       <div class="bcard__body">
-        <div class="bcard__meta"><span class="tag">Novo</span><time datetime="2026-12-07">7. prosinca 2026. · 4 min čitanja</time></div>
+        <div class="bcard__meta"><span class="tag">Vodič</span><time datetime="2026-12-07">7. prosinca 2026. · 4 min čitanja</time></div>
         <h2>Web stranica za obrtnike: 10 stvari koje mora imati</h2>
         <p>Jasna poruka, poziv jednim dodirom, usluge s cijenama, prave fotografije i recenzije. Kontrolni popis od 10 stavki za web stranicu obrta koja donosi upite.</p>
         <span class="pf__go">Pročitajte članak <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
