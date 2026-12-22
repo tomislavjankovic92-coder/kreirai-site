@@ -2,139 +2,169 @@
 <html lang="hr">
 <head>
 <meta charset="UTF-8">
+<script>
+  // SEO: jedna adresa po stranici. GitHub Pages ne zna raditi 301
+  // preusmjeravanja, pa svaku "drugu" adresu iste stranice odmah
+  // prebacujemo na službenu (ista kao ):
+  // www.kreirai.hr → kreirai.hr, /index.html → /, /portfolio → /portfolio.html
+  (function () {
+    var h = location.hostname;
+    if (h !== 'kreirai.hr' && h !== 'www.kreirai.hr') return;
+    var p = location.pathname, n = p;
+    if (/\/index\.html$/.test(n)) n = n.replace(/index\.html$/, '');
+    var m = n.match(/^\/(usluge|portfolio|onama|kontakt|faq|blog|privatnost|uvjeti|koliko-kosta-web-stranica-za-obrt|web-stranica-ili-facebook-stranica|google-profil-tvrtke|izrada-webshopa-za-mali-posao|google-recenzije-za-male-tvrtke|odrzavanje-web-stranice|registracija-hr-domene-za-obrt|eracun-pausalni-obrt-2027|sto-pripremiti-prije-izrade-web-stranice|ai-pretrazivanje-za-obrtnike|brzina-web-stranice|pravila-za-webshop-2026|google-search-console-za-obrtnike|izrada-web-stranica-osijek|web-stranica-za-obrtnike|nkd-sifra-izrada-web-stranica|web-stranica-za-gradevinski-obrt|kako-odabrati-izradivaca-web-stranice)\/?$/);
+    if (m) n = '/' + m[1] + '.html';
+    if (h !== 'kreirai.hr' || n !== p) location.replace('https://kreirai.hr' + n + location.search + location.hash);
+  })();
+</script>
+<script>
+  // Spriječi preglednik da pri osvježavanju (refresh) stranice vrati
+  // korisnika na mjesto gdje je zadnje skrolao — stranica uvijek kreće
+  // od vrha. Mora se postaviti što prije, prije nego preglednik stigne
+  // primijeniti svoje zadano ponašanje vraćanja scroll pozicije.
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+</script>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'none'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stranica nije pronađena — KreirAI</title>
-<meta name="robots" content="noindex, follow">
-
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/icon-180.png">
+<title>Stranica nije pronađena | KreirAI</title>
+<meta name="description" content="Tražena stranica ne postoji ili je premještena. Vratite se na početnu ili pogledajte usluge i blog KreirAI-ja.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:site_name" content="KreirAI">
+<meta property="og:title" content="KreirAI — Pravila privatnosti">
+<meta property="og:description" content="Kako KreirAI postupa s vašim podacima: ne pratimo posjetitelje, što se događa s porukama iz kontakt obrasca i e-pošte, vanjski servisi i vaša prava prema GDPR-u.">
+<meta property="og:image" content="https://kreirai.hr/og-kreirai.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KreirAI logo, mobitel koji zvoni s pozivom novog klijenta, gotovo za 10 dana, web stranice od 90 € mjesečno">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kreirai.hr/og-kreirai.jpg">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/icon-16.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/icon-180.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="tailwind.css">
-
-<style>
-  /* This page is deliberately always in the dark "hero stage" look
-     (same as the homepage hero) rather than following the site-wide
-     light/dark toggle — a 404 is a one-off dead end, not a page people
-     browse, so it skips that extra complexity on purpose. */
-  html, body{ background:#0A0E1A; color:#EBEFFA; }
-  body{ overflow-x:hidden; max-width:100%; }
-
-  .text-gradient{
-    background-image: linear-gradient(100deg, #3EE8F5 0%, #9B7BFF 85%);
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-  }
-
-  .stage{
-    background:
-      radial-gradient(circle at 50% 40%, rgba(62,232,245,.20), transparent 42%),
-      radial-gradient(circle at 25% 15%, rgba(155,123,255,.16), transparent 60%),
-      radial-gradient(circle at 78% 78%, rgba(62,232,245,.14), transparent 55%),
-      #0A0E1A;
-  }
-  .stage-grid{
-    background-image:
-      linear-gradient(rgba(235,239,250,.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(235,239,250,.06) 1px, transparent 1px);
-    background-size:26px 26px;
-    -webkit-mask-image:radial-gradient(circle at 50% 42%, black 0%, transparent 68%);
-    mask-image:radial-gradient(circle at 50% 42%, black 0%, transparent 68%);
-  }
-
-  @keyframes fade-up{
-    from{ opacity:0; transform:translateY(22px); }
-    to{ opacity:1; transform:none; }
-  }
-  .fade-up{ animation: fade-up .8s cubic-bezier(.16,.8,.24,1) both; }
-  .fade-up-1{ animation-delay:.05s; }
-  .fade-up-2{ animation-delay:.15s; }
-  .fade-up-3{ animation-delay:.25s; }
-  @media (prefers-reduced-motion: reduce){
-    .fade-up{ animation:none; opacity:1; transform:none; }
-  }
-
-  /* Glowing-border buttons — same chasing-ring effect as the rest of
-     the site (see index.html for the full explanation). */
-  @property --glow-angle{ syntax:'<angle>'; initial-value:0deg; inherits:false; }
-  .btn-glow{
-    position: relative;
-    isolation: isolate;
-    box-shadow: 0 0 8px 0 rgba(62,232,245,.32);
-    transition: box-shadow .3s ease, transform .2s ease;
-  }
-  .btn-glow:hover, .btn-glow:focus-visible{
-    box-shadow: 0 0 14px 2px rgba(62,232,245,.48);
-  }
-  .btn-glow::before{
-    content:"";
-    position:absolute; inset:0; box-sizing:border-box; border-radius:inherit;
-    padding:1.5px;
-    background: conic-gradient(from var(--glow-angle), transparent 0%, rgba(62,232,245,.85) 26%, rgba(155,123,255,.85) 48%, transparent 68%);
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor; mask-composite: exclude;
-    mask-repeat:no-repeat; -webkit-mask-repeat:no-repeat;
-    filter: blur(.5px);
-    animation: btn-ring-spin 2.8s linear infinite;
-    pointer-events:none;
-    -webkit-transform: translateZ(0); transform: translateZ(0);
-  }
-  @keyframes btn-ring-spin{ to{ --glow-angle:360deg; } }
-  @media (prefers-reduced-motion: reduce){
-    .btn-glow{ transition:none; }
-    .btn-glow::before{ animation:none; }
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/arcade.css?v=31">
 </head>
-<body class="font-sans antialiased">
-
-<header class="relative z-10">
-  <div class="max-w-6xl mx-auto px-5 sm:px-8 py-6 flex items-center justify-between">
-    <a href="index.html" class="font-serif font-semibold text-xl tracking-tight">
-      <span class="text-[#EBEFFA]">Kreir</span><span class="text-gradient">AI</span>
-    </a>
-    <a href="index.html" class="font-mono text-xs tracking-[0.1em] uppercase text-[#A6AFC9] hover:text-[#EBEFFA] transition">← Početna</a>
-  </div>
+<body class="no-js">
+<a class="sr-only" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="nav" id="top">
+  <a class="nav__logo" href="/" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+  <nav class="nav__links" aria-label="Glavni izbornik">
+    <a href="/">Početna</a>
+    <a href="/usluge.html">Usluge</a>
+    <a href="/portfolio.html">Portfolio</a>
+    <a href="/blog.html">Blog</a>
+    <a href="/onama.html">O nama</a>
+    <a href="/kontakt.html">Kontakt</a>
+    <a href="/faq.html">Pitanja</a>
+  </nav>
+  <span class="nav__spacer"></span>
+  <a class="nav__cta" href="/kontakt.html" data-snd="coin">Zatražite <span>ponudu</span></a>
+  <button class="nav__burger" id="burger" type="button" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="menu"><span></span></button>
 </header>
+<nav class="menu" id="menu" aria-label="Mobilni izbornik">
+  <a href="/">Početna</a>
+  <a href="/usluge.html">Usluge</a>
+  <a href="/portfolio.html">Portfolio</a>
+  <a href="/blog.html">Blog</a>
+  <a href="/onama.html">O nama</a>
+  <a href="/kontakt.html">Kontakt</a>
+  <a href="/faq.html">Pitanja</a>
+  <a class="btn btn--lemon" href="/kontakt.html">Zatražite ponudu</a>
+  <div class="menu__contact"><a href="tel:+385925010329">Nazovite: 092 501 0329</a><a href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener">WhatsApp</a><a href="viber://chat?number=%2B385925010329">Viber</a></div>
+</nav>
 
-<main class="stage relative min-h-[80vh] flex items-center">
-  <div class="stage-grid absolute inset-0"></div>
-
-  <div class="relative max-w-3xl mx-auto px-5 sm:px-8 py-16 text-center">
-    <p class="fade-up fade-up-1 font-mono text-xs tracking-[0.18em] uppercase text-cyan-bright">// Greška 404</p>
-
-    <div class="fade-up fade-up-2 font-serif font-semibold text-gradient leading-none mt-4 text-[96px] sm:text-[140px] lg:text-[168px]">
-      404
-    </div>
-
-    <h1 class="fade-up fade-up-2 font-serif font-semibold text-2xl sm:text-3xl mt-2">
-      Ova stranica ne postoji.
-    </h1>
-    <p class="fade-up fade-up-3 mt-4 text-[#A6AFC9] max-w-[52ch] mx-auto">
-      Možda je adresa pogrešno upisana ili je stranica premještena. Vratite se na početnu ili nam javite što ste tražili — rado ćemo pomoći.
-    </p>
-
-    <div class="fade-up fade-up-3 mt-8 flex flex-wrap items-center justify-center gap-3">
-      <a href="index.html" class="btn-glow inline-flex items-center gap-2 bg-gradient-to-r from-cyan-bright to-violet-bright text-[#0A0E1A] font-bold text-sm px-6 py-3.5 rounded-full shadow-soft hover:-translate-y-0.5 transition">
-        Natrag na početnu
-      </a>
-      <a href="index.html#kontakt" class="btn-glow inline-flex items-center gap-2 border border-[#232B47] text-[#EBEFFA] font-bold text-sm px-6 py-3.5 rounded-full hover:bg-[#161D34] transition">
-        Pošaljite upit
-      </a>
+<main id="sadrzaj">
+<section class="phero phero--ink" style="padding-bottom:90px">
+  <div class="wrap">
+    <span class="lbl rv"><i></i>Greška 404</span>
+    <h1 class="display rv" style="--dl:.08s">Game over? <span class="y">Ne baš.</span></h1>
+    <p class="lead rv" style="--dl:.16s;max-width:640px;margin-top:18px">Stranica koju tražite ne postoji ili je premještena. Pikso je pretražio sve levele i nije je našao, ali evo kamo možete dalje.</p>
+    <div class="rv" style="--dl:.24s;display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+      <a class="btn btn--lemon" href="/">Na početnu</a>
+      <a class="btn btn--white" href="/usluge.html">Usluge i cijene</a>
+      <a class="btn btn--white" href="/kontakt.html">Kontakt</a>
     </div>
   </div>
+</section>
+<section class="sec sec--paper sec--grid">
+  <div class="wrap">
+    <div class="doc rv">
+      <h2 style="margin-top:0">Najčitaniji vodiči</h2>
+      <ul>
+        <li><a href="/koliko-kosta-web-stranica-za-obrt.html">Koliko košta web stranica za obrt</a></li>
+        <li><a href="/google-profil-tvrtke.html">Google profil tvrtke: kako ga otvoriti i urediti</a></li>
+        <li><a href="/web-stranica-za-obrtnike.html">Web stranica za obrtnike: 10 stvari koje mora imati</a></li>
+        <li><a href="/izrada-web-stranica-osijek.html">Izrada web stranica Osijek</a></li>
+        <li><a href="/blog.html">Svi članci na blogu</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer class="relative z-10 border-t border-[#232B47]">
-  <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-[#A6AFC9]">
-    <span class="font-serif font-semibold text-[#EBEFFA]"><span>Kreir</span><span class="text-gradient">AI</span></span>
-    <span>© 2026 KreirAI. Sva prava pridržana.</span>
+<footer class="foot">
+  <div class="foot__mark" aria-hidden="true"><div>
+    <span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span><span>KreirAI</span>
+  </div></div>
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="nav__logo" href="/" style="height:52px;border-radius:8px" aria-label="KreirAI — početna">Kreir<b>AI</b></a>
+      <nav aria-label="Podnožje">
+        <a href="/usluge.html">Usluge</a><a href="/portfolio.html">Portfolio</a><a href="/blog.html">Blog</a><a href="/onama.html">O nama</a><a href="/kontakt.html">Kontakt</a><a href="/faq.html">Pitanja</a>
+        <a href="/izrada-web-stranica-osijek.html">Izrada web stranica Osijek</a><a href="/uvjeti.html">Uvjeti korištenja</a><a href="/privatnost.html">Pravila privatnosti</a><a href="/cjenik.xml">Cjenik (XML)</a><a href="/cjenik.csv">Cjenik (CSV)</a>
+      </nav>
+      <span>© 2026 KreirAI. Sva prava pridržana.</span>
+    </div>
+    <div class="foot__contact">
+      <a class="fc fc--tel" href="tel:+385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>092 501 0329</a>
+      <a class="fc fc--wa" href="https://wa.me/385925010329?text=Pozdrav%21%20Zanima%20me%20izrada%20web%20stranice." target="_blank" rel="noopener"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>WhatsApp</a>
+      <a class="fc fc--vb" href="viber://chat?number=%2B385925010329"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></svg></span>Viber</a>
+    </div>
+    <div class="foot__soc">
+      <span class="foot__soc-l">Pratite nas:</span>
+      <a class="fs fs--ig" href="https://www.instagram.com/kreirai.hr/" target="_blank" rel="noopener" aria-label="KreirAI na Instagramu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg><span>Instagram</span></a>
+      <a class="fs fs--fb" href="https://www.facebook.com/profile.php?id=61595011559328" target="_blank" rel="noopener" aria-label="KreirAI na Facebooku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.2h-3V8.4c0-.9.3-1.5 1.6-1.5h1.6V4.1a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.2H7.7v3.2h2.6V21z"/></svg><span>Facebook</span></a>
+      <a class="fs fs--tt" href="https://www.tiktok.com/@kreirai.hr" target="_blank" rel="noopener" aria-label="KreirAI na TikToku"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.2 3c.3 2.3 1.7 3.8 4 4v3.1a7.3 7.3 0 0 1-4-1.2v6.3A5.8 5.8 0 1 1 10.4 9.4v3.2a2.7 2.7 0 1 0 2.7 2.6V3z"/></svg><span>TikTok</span></a>
+    </div>
+    <div class="foot__danger"><button type="button" class="dont" id="dontBtn">Nikako ne stiskajte ovo</button></div>
+    <div class="foot__legal">
+      <p><strong>KreirAI, obrt za računalno stvaralaštvo</strong>, vl. Tomislav Janković · Osijek, Hrvatska · <a href="mailto:info@kreirai.hr">info@kreirai.hr</a> · <a href="tel:+385925010329">092 501 0329</a></p>
+      <p>Nismo u sustavu PDV-a — PDV nije obračunat temeljem čl. 90. st. 1. Zakona o PDV-u. Sve navedene cijene su konačne.</p>
+    </div>
   </div>
 </footer>
 
+<div class="hud" id="hud" role="region" aria-label="Igrica: bodovi">
+  <div class="hud__score"><small>BODOVI</small><b id="score">000000</b></div>
+  <button type="button" id="sndBtn" aria-pressed="false">🔈 Zvuk</button>
+  <button type="button" class="hud__ach" id="achBtn" aria-label="Otključana postignuća">🏆 <span id="achN">0</span></button>
+  <button type="button" class="hud__min" id="hudMin" aria-label="Sakrij traku s bodovima">–</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><small>Postignuće otključano</small><strong id="toastT">—</strong><em id="toastP">+0</em></div>
+<div class="msg" id="msg" role="status" aria-live="polite" aria-hidden="true">
+  <div class="msg__bar" id="msgBar"><span>1 nova poruka <em>(baci me)</em></span><button class="msg__x" type="button" id="msgX" aria-label="Zatvori poruku">×</button></div>
+  <div class="msg__body"><span class="msg__ico" aria-hidden="true">!</span><div><strong id="msgFrom">Od: vašeg telefona</strong><p id="msgTxt">„Zašto više ne zvonim?“</p></div></div>
+  <div class="msg__btns"><a href="/kontakt.html" id="msgGo" data-snd="coin">Obratite se KreirAI-ju</a><button type="button" id="msgC">Zatvori</button></div>
+</div>
+<div id="cookieBanner" class="cookie" hidden role="dialog" aria-live="polite" aria-label="Obavijest o kolačićima">
+  <strong>Kolačić? 🍪</strong>
+  <p>Ova stranica koristi kolačiće/lokalnu pohranu nužnu za rad (npr. pamćenje bodova i postavki). Nastavkom korištenja pristajete na to. Više u <a href="/privatnost.html">Pravilima privatnosti</a>.</p>
+  <button id="cookieAccept" type="button" class="btn btn--ink">Slažem se</button>
+</div>
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+<div class="boom" id="boom" role="alertdialog" aria-modal="true" aria-labelledby="boomT" hidden>
+  <button type="button" class="boom__fix" id="boomFix">↺ Popravi stranicu</button>
+  <div class="boom__card"><span class="boom__lbl">GREŠKA 418 · KORISNIK JE STISNUO</span><strong id="boomT">Pa jesam li rekao da ne stišćete?!</strong><p>Sad ste sve srušili. Srećom, imamo gumb i za to — gore.</p></div>
+</div>
+
+<script src="/arcade.js?v=31"></script>
 </body>
 </html>
